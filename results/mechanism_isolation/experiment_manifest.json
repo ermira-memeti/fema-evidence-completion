@@ -1,0 +1,160 @@
+{
+  "name": "FEMA mechanism isolation: four-factor post-hoc exploratory ablation",
+  "created_utc": "2026-10-31T21:48:46.976597+00:00",
+  "n_development_questions": 24,
+  "n_heldout_questions": 24,
+  "evaluation_mapping_status": "provisional; human adjudication pending",
+  "frozen_config_status": "reconstructed; original configuration identifier not validated",
+  "reconstructed_configuration": {
+    "ontology_expansion_terms": {
+      "coverage": "coverage applies",
+      "exclusion": "not covered",
+      "exception": "exception",
+      "deductible": "deductible exemption",
+      "limit": "limit of liability",
+      "condition": "eligibility condition",
+      "loss_settlement": "loss settlement",
+      "coinsurance": "coinsurance penalty",
+      "loss_obligation": "proof of loss"
+    },
+    "maximum_question_companion_concepts": 2,
+    "ontology_branch_weight": 0.2
+  },
+  "top_k": 10,
+  "candidate_k": 50,
+  "rrf_constant": 60,
+  "evaluation_k": 5,
+  "bootstrap_seed": 42,
+  "bootstrap_resamples": 20000,
+  "factor_order": [
+    "use_query_expansion",
+    "use_concept_dependencies",
+    "use_adjacency",
+    "use_reference_links"
+  ],
+  "factor_configurations": {
+    "E0_C0_A0_R0": {
+      "use_query_expansion": false,
+      "use_concept_dependencies": false,
+      "use_adjacency": false,
+      "use_reference_links": false
+    },
+    "E0_C0_A0_R1": {
+      "use_query_expansion": false,
+      "use_concept_dependencies": false,
+      "use_adjacency": false,
+      "use_reference_links": true
+    },
+    "E0_C0_A1_R0": {
+      "use_query_expansion": false,
+      "use_concept_dependencies": false,
+      "use_adjacency": true,
+      "use_reference_links": false
+    },
+    "E0_C0_A1_R1": {
+      "use_query_expansion": false,
+      "use_concept_dependencies": false,
+      "use_adjacency": true,
+      "use_reference_links": true
+    },
+    "E0_C1_A0_R0": {
+      "use_query_expansion": false,
+      "use_concept_dependencies": true,
+      "use_adjacency": false,
+      "use_reference_links": false
+    },
+    "E0_C1_A0_R1": {
+      "use_query_expansion": false,
+      "use_concept_dependencies": true,
+      "use_adjacency": false,
+      "use_reference_links": true
+    },
+    "E0_C1_A1_R0": {
+      "use_query_expansion": false,
+      "use_concept_dependencies": true,
+      "use_adjacency": true,
+      "use_reference_links": false
+    },
+    "E0_C1_A1_R1": {
+      "use_query_expansion": false,
+      "use_concept_dependencies": true,
+      "use_adjacency": true,
+      "use_reference_links": true
+    },
+    "E1_C0_A0_R0": {
+      "use_query_expansion": true,
+      "use_concept_dependencies": false,
+      "use_adjacency": false,
+      "use_reference_links": false
+    },
+    "E1_C0_A0_R1": {
+      "use_query_expansion": true,
+      "use_concept_dependencies": false,
+      "use_adjacency": false,
+      "use_reference_links": true
+    },
+    "E1_C0_A1_R0": {
+      "use_query_expansion": true,
+      "use_concept_dependencies": false,
+      "use_adjacency": true,
+      "use_reference_links": false
+    },
+    "E1_C0_A1_R1": {
+      "use_query_expansion": true,
+      "use_concept_dependencies": false,
+      "use_adjacency": true,
+      "use_reference_links": true
+    },
+    "E1_C1_A0_R0": {
+      "use_query_expansion": true,
+      "use_concept_dependencies": true,
+      "use_adjacency": false,
+      "use_reference_links": false
+    },
+    "E1_C1_A0_R1": {
+      "use_query_expansion": true,
+      "use_concept_dependencies": true,
+      "use_adjacency": false,
+      "use_reference_links": true
+    },
+    "E1_C1_A1_R0": {
+      "use_query_expansion": true,
+      "use_concept_dependencies": true,
+      "use_adjacency": true,
+      "use_reference_links": false
+    },
+    "E1_C1_A1_R1": {
+      "use_query_expansion": true,
+      "use_concept_dependencies": true,
+      "use_adjacency": true,
+      "use_reference_links": true
+    }
+  },
+  "legacy_mapping": {
+    "E0_C0_A0_R0": "hybrid_rrf",
+    "E0_C0_A0_R1": "reference_only",
+    "E0_C0_A1_R0": "adjacency_only",
+    "E0_C0_A1_R1": "structure_only",
+    "E1_C1_A0_R0": "concept_only",
+    "E1_C1_A0_R1": "concept_reference",
+    "E1_C1_A1_R0": "concept_adjacency",
+    "E1_C1_A1_R1": "full_iko"
+  },
+  "legacy_code_equivalence_checked": true,
+  "legacy_code_equivalence_all_passed": true,
+  "saved_04_verification_checked": true,
+  "saved_04_verification_top5_set_equal": {
+    "development": true,
+    "heldout": true
+  },
+  "input_sha256": {
+    "src/retrieval.py": "85ef4bafd3fd59539147223591e6210206849d64ff49fb9b8c59cb617eaa63e0",
+    "src/ontology.py": "c6f26c5303b9a03e994762811127eda12b4d37037bec38af8e6760b44fe9d687",
+    "src/retrieval_fine_ablation.py": "af27671285ab1d319bbdb12f1acf737c20c4ec01380b95590d62430bc7e226fd",
+    "data/development/fema_gold_questions.csv": "79027499785ed2f57ecad4f8f07926eb8d057e7c52381ae6a9f3e9180689a504",
+    "data/development/fema_gold_chunk_mapping_final.csv": "8169599983024b7f217b3fc648ccd927eb043961f10f3b7398ac7b19c67e48cb",
+    "data/heldout/heldout_multichunk_gold_final.csv": "4bc4ab1453242b36532890aa257878ffde4968f49b387703f050340c1a33536a",
+    "data/heldout/heldout_evidence_mapping_stage6.csv": "7fae06bb63eefbce6308c35273fb10a8d04bcf77f29deb38d3663b4d0ce49404"
+  },
+  "analysis_note": "E-only is inactive under original eligibility; C toggles both concept scores and eligibility. Statistical tests exploratory and multiple comparisons."
+}

@@ -1,0 +1,489 @@
+{
+  "project": "Paper 1 - FEMA Ontology-Guided Retrieval",
+  "manifest_version": "1.0",
+  "generated_at_utc": "2026-10-14T22:03:24.693207+00:00",
+  "project_root": "[LOCAL_WORKSPACE]2\\02_FEMA_REFACTORED",
+  "evaluation_status": "PROVISIONAL_PENDING_HUMAN_ADJUDICATION",
+  "frozen_development_config_sha256_reference": "9c901428a08c2a28ae43d81788fd0322c59d38d11aabf56841c6e390475b6039",
+  "experiment": {
+    "corpus_chunks": 880,
+    "development_questions": 24,
+    "heldout_questions": 24,
+    "retrieval_methods": [
+      "Hybrid-RRF",
+      "Sparse-IKO",
+      "Full-IKO-V2",
+      "Selective-IKO-V2"
+    ],
+    "evaluation_k": 5,
+    "annotation_scenarios": {
+      "original_stage6_evidence_units": 57,
+      "scenario_a_evidence_units": 59,
+      "scenario_b_evidence_units": 58
+    },
+    "preliminary_annotation_audit": {
+      "supported": 16,
+      "supported_with_qualification": 6,
+      "incomplete": 2,
+      "human_adjudication": "PENDING"
+    }
+  },
+  "key_artifacts": {
+    "data/heldout/heldout_multichunk_gold_final.csv": {
+      "present": true,
+      "sha256": "4bc4ab1453242b36532890aa257878ffde4968f49b387703f050340c1a33536a"
+    },
+    "data/heldout/heldout_evidence_mapping_stage6.csv": {
+      "present": true,
+      "sha256": "7fae06bb63eefbce6308c35273fb10a8d04bcf77f29deb38d3663b4d0ce49404"
+    },
+    "results/heldout/heldout_provisional_metrics_summary.csv": {
+      "present": true,
+      "sha256": "f6ea9e1546cb70593f2a07d133fcadbe5808e66fcdcc5dae42926db284d18b48"
+    },
+    "results/heldout/heldout_annotation_quality_report.csv": {
+      "present": true,
+      "sha256": "9df3bac71d0610a0508a1ddef59c20e271cafe3e01b8efe33cbff5a467108860"
+    },
+    "results/heldout/heldout_evidence_mapping_sensitivity_additions.csv": {
+      "present": true,
+      "sha256": "c5b16ba0c073f7370e73e725c910146ee5c0ad9c66fcdba2d1b0a6032ae26b60"
+    },
+    "results/heldout/heldout_evidence_mapping_sensitivity_scenario_b.csv": {
+      "present": true,
+      "sha256": "06cb3c732c886717fa0c7b23fcd024cf52d3fd17ae855ea51001cbe9d7e9873a"
+    },
+    "results/heldout/heldout_three_scenario_comparison.csv": {
+      "present": true,
+      "sha256": "57a3e7ad997a65de41eff75326786181f014f1f35e9244183647ff97611d9646"
+    },
+    "results/heldout/heldout_original_paired_sign_tests.csv": {
+      "present": true,
+      "sha256": "dc98cb6b87152c9574f88f475de2728bdc3546aec2e59d3d40cad61c49e65b18"
+    },
+    "results/heldout/heldout_original_paired_bootstrap_ecs.csv": {
+      "present": true,
+      "sha256": "f60eb0a0fe7af7f856de888fda632b4359c656abff5ee473f4ee11780c40b6cc"
+    },
+    "results/heldout/heldout_paired_effect_robustness_across_scenarios.csv": {
+      "present": true,
+      "sha256": "a58beff5e2c8b25a51aeedfe7c181f8b2c88793bb9318941ae0b75b116d24f4b"
+    }
+  },
+  "files": [
+    {
+      "relative_path": "src/__init__.py",
+      "category": "src",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "src/config.py",
+      "category": "src",
+      "size_bytes": 1257,
+      "sha256": "10b7a184caf40eede4f4827858e65d3b3e5480d4831ebae088eb8641e0986ecb"
+    },
+    {
+      "relative_path": "src/evaluation.py",
+      "category": "src",
+      "size_bytes": 7763,
+      "sha256": "13601d18f1993df0640c19a28eb5acb290dc6fd2440025038f8c646025883d73"
+    },
+    {
+      "relative_path": "src/experiments.py",
+      "category": "src",
+      "size_bytes": 11564,
+      "sha256": "8a5bda6de1242bfbfd8d62dcbeae74c2f108723967b8510d9956d0ef0f17fd7b"
+    },
+    {
+      "relative_path": "src/indexes.py",
+      "category": "src",
+      "size_bytes": 1101,
+      "sha256": "21c924ea38f0199378d65e032dca9e3bab1454c4e1e49d057a97b88261aa67c3"
+    },
+    {
+      "relative_path": "src/loaders.py",
+      "category": "src",
+      "size_bytes": 1232,
+      "sha256": "eb7968d0d58bcc423b896551311e32efbd1c059a6522e2c2728d21bc5c94e853"
+    },
+    {
+      "relative_path": "src/metrics.py",
+      "category": "src",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relative_path": "src/ontology.py",
+      "category": "src",
+      "size_bytes": 7040,
+      "sha256": "c6f26c5303b9a03e994762811127eda12b4d37037bec38af8e6760b44fe9d687"
+    },
+    {
+      "relative_path": "src/pipeline.py",
+      "category": "src",
+      "size_bytes": 12386,
+      "sha256": "4d2efe297475e98f3726effd8b85627d332a6447fd6d9380b75b254f4a632900"
+    },
+    {
+      "relative_path": "src/retrieval.py",
+      "category": "src",
+      "size_bytes": 33495,
+      "sha256": "85ef4bafd3fd59539147223591e6210206849d64ff49fb9b8c59cb617eaa63e0"
+    },
+    {
+      "relative_path": "src/Untitled.ipynb",
+      "category": "src",
+      "size_bytes": 337,
+      "sha256": "a5add83445fa7c72cc803f779c1ddd415cb213853d7e0b51418008256be0cdc6"
+    },
+    {
+      "relative_path": "notebooks/00_Initialization.ipynb",
+      "category": "notebooks",
+      "size_bytes": 18013,
+      "sha256": "f5bb7babc6fa95a0c447f89bc609fdf8aade95b9f74a69bbdf2b05ec6d0777e6"
+    },
+    {
+      "relative_path": "notebooks/01_Development.ipynb",
+      "category": "notebooks",
+      "size_bytes": 212743,
+      "sha256": "62fd2224ad003074968c4ac8b27c2c5e2628aa0c69cbfc912043a570f2b0182a"
+    },
+    {
+      "relative_path": "notebooks/02_Final_Evaluation.ipynb",
+      "category": "notebooks",
+      "size_bytes": 254978,
+      "sha256": "084464303158864b2d15b60ae392c34cefedc6f34484f841c889d220e2b82bf6"
+    },
+    {
+      "relative_path": "notebooks/results/development/full_iko_v2_top5_metrics.csv",
+      "category": "notebooks",
+      "size_bytes": 160,
+      "sha256": "d5e8f3ce8e281904b2bf5c0ec69420596d8ca9c565ccce75b1f7a0b241f85e66"
+    },
+    {
+      "relative_path": "notebooks/results/development/full_iko_v2_top5_retrieval.csv",
+      "category": "notebooks",
+      "size_bytes": 70823,
+      "sha256": "0e220dfafba78f562442fb5013ed7c694f5f5979409325febe390def6a214581"
+    },
+    {
+      "relative_path": "notebooks/results/development/selective_iko_v2_gate_decisions.csv",
+      "category": "notebooks",
+      "size_bytes": 1284,
+      "sha256": "0887e4b2add947495f9a468f6308d8a9c56cf2dd30e100575336dea3719b885b"
+    },
+    {
+      "relative_path": "notebooks/results/development/selective_iko_v2_top10_retrieval.csv",
+      "category": "notebooks",
+      "size_bytes": 139254,
+      "sha256": "f4a79865a8684582d557fa39be8f3aa475003fd44bc1c3b91e148f60b3d6c047"
+    },
+    {
+      "relative_path": "notebooks/results/development/selective_iko_v2_top5_metrics.csv",
+      "category": "notebooks",
+      "size_bytes": 178,
+      "sha256": "8d9e57a428e8d78c0b9974f29ab40167bb20c71329b39b6e1d56371ec7a9a895"
+    },
+    {
+      "relative_path": "data/development/fema_gold_chunk_mapping_final.csv",
+      "category": "data/development",
+      "size_bytes": 31804,
+      "sha256": "8169599983024b7f217b3fc648ccd927eb043961f10f3b7398ac7b19c67e48cb"
+    },
+    {
+      "relative_path": "data/development/fema_gold_questions.csv",
+      "category": "data/development",
+      "size_bytes": 12428,
+      "sha256": "79027499785ed2f57ecad4f8f07926eb8d057e7c52381ae6a9f3e9180689a504"
+    },
+    {
+      "relative_path": "data/development/fema_question_dependency_analysis_final.csv",
+      "category": "data/development",
+      "size_bytes": 2556,
+      "sha256": "8b1156fd5f46e1c861666ab6e62509bbc4dc3b811c3a0abb8041b79887624df9"
+    },
+    {
+      "relative_path": "data/heldout/heldout_evidence_mapping_stage6.csv",
+      "category": "data/heldout",
+      "size_bytes": 4736,
+      "sha256": "7fae06bb63eefbce6308c35273fb10a8d04bcf77f29deb38d3663b4d0ce49404"
+    },
+    {
+      "relative_path": "data/heldout/heldout_multichunk_gold_final.csv",
+      "category": "data/heldout",
+      "size_bytes": 55178,
+      "sha256": "4bc4ab1453242b36532890aa257878ffde4968f49b387703f050340c1a33536a"
+    },
+    {
+      "relative_path": "data/processed/fema_clause_chunks.csv",
+      "category": "data/processed",
+      "size_bytes": 280811,
+      "sha256": "92b8809504794742f3015f3e72304ac99cb3135654bfc98ddaab2155482892c3"
+    },
+    {
+      "relative_path": "data/processed/fema_clause_chunks_with_iko_concepts.csv",
+      "category": "data/processed",
+      "size_bytes": 294461,
+      "sha256": "520fc455d862950fecebe73b08331850fe8dd09d9ee5fe244f9c453c32b477da"
+    },
+    {
+      "relative_path": "results/development/hybrid_rrf_metrics.csv",
+      "category": "results/development",
+      "size_bytes": 4553,
+      "sha256": "20eafdac06059c8958426dfb027d1424e9cdc8985f588d771368baaa817e796f"
+    },
+    {
+      "relative_path": "results/development/hybrid_rrf_results.csv",
+      "category": "results/development",
+      "size_bytes": 127717,
+      "sha256": "d7f67766e4935c1fc87fcf3b45c5c981c567daaf59bc5f7770a260d495dde1c0"
+    },
+    {
+      "relative_path": "results/development/hybrid_rrf_summary.csv",
+      "category": "results/development",
+      "size_bytes": 669,
+      "sha256": "ef7195782bc986d4beac3ebefb6ee8b4a557769d57db8d2a009fd75847cbe4f2"
+    },
+    {
+      "relative_path": "results/development/selective_iko_v2_verification_manifest.json",
+      "category": "results/development",
+      "size_bytes": 588,
+      "sha256": "ab9b6852d6206640a7ef073f90787507f631cd2c9f64efd1be754b8b2ca5e476"
+    },
+    {
+      "relative_path": "results/development/selective_iko_v2_verified_gate_decisions.csv",
+      "category": "results/development",
+      "size_bytes": 1284,
+      "sha256": "0887e4b2add947495f9a468f6308d8a9c56cf2dd30e100575336dea3719b885b"
+    },
+    {
+      "relative_path": "results/development/selective_iko_v2_verified_metrics.csv",
+      "category": "results/development",
+      "size_bytes": 178,
+      "sha256": "8d9e57a428e8d78c0b9974f29ab40167bb20c71329b39b6e1d56371ec7a9a895"
+    },
+    {
+      "relative_path": "results/development/selective_iko_v2_verified_top10.csv",
+      "category": "results/development",
+      "size_bytes": 139254,
+      "sha256": "f4a79865a8684582d557fa39be8f3aa475003fd44bc1c3b91e148f60b3d6c047"
+    },
+    {
+      "relative_path": "results/heldout/full_iko_v2_provisional_question_metrics.csv",
+      "category": "results/heldout",
+      "size_bytes": 1301,
+      "sha256": "3ba71a1ece35fa5b56aaadd7d83dbf3a6f088b8fb867bddb7fd7b67b2c6d156f"
+    },
+    {
+      "relative_path": "results/heldout/full_iko_v2_scenario_b_question_metrics.csv",
+      "category": "results/heldout",
+      "size_bytes": 1307,
+      "sha256": "c76e56578543623c217da7538e90cba89374004666c1e9c8450279a1af9b419f"
+    },
+    {
+      "relative_path": "results/heldout/full_iko_v2_sensitivity_question_metrics.csv",
+      "category": "results/heldout",
+      "size_bytes": 1337,
+      "sha256": "8075604e6bc99d253698ea2ad3ba2714329213fabe67b598a766e1751f4fa049"
+    },
+    {
+      "relative_path": "results/heldout/full_iko_v2_top10.csv",
+      "category": "results/heldout",
+      "size_bytes": 142836,
+      "sha256": "091e2d8c662efad028397a8010fde99d3009d716c14c5e56a480ffa45eea61b2"
+    },
+    {
+      "relative_path": "results/heldout/heldout_annotation_quality_report.csv",
+      "category": "results/heldout",
+      "size_bytes": 14148,
+      "sha256": "9df3bac71d0610a0508a1ddef59c20e271cafe3e01b8efe33cbff5a467108860"
+    },
+    {
+      "relative_path": "results/heldout/heldout_evidence_adjudication_review.csv",
+      "category": "results/heldout",
+      "size_bytes": 1210,
+      "sha256": "5e9fad6546229515cc502c01c3ed8e2978bdb187ad6dc0b98cc45e01ba4c239d"
+    },
+    {
+      "relative_path": "results/heldout/heldout_evidence_mapping_sensitivity_additions.csv",
+      "category": "results/heldout",
+      "size_bytes": 4932,
+      "sha256": "c5b16ba0c073f7370e73e725c910146ee5c0ad9c66fcdba2d1b0a6032ae26b60"
+    },
+    {
+      "relative_path": "results/heldout/heldout_evidence_mapping_sensitivity_scenario_b.csv",
+      "category": "results/heldout",
+      "size_bytes": 4853,
+      "sha256": "06cb3c732c886717fa0c7b23fcd024cf52d3fd17ae855ea51001cbe9d7e9873a"
+    },
+    {
+      "relative_path": "results/heldout/heldout_evidence_provenance_audit.csv",
+      "category": "results/heldout",
+      "size_bytes": 3448,
+      "sha256": "2cbe189bbd851ea09cda72b285438de90c878e52799b4207351662bbb427f9ba"
+    },
+    {
+      "relative_path": "results/heldout/heldout_evidence_sufficiency_review.csv",
+      "category": "results/heldout",
+      "size_bytes": 38890,
+      "sha256": "cad5d94176e667d31e5a64a9137918c7f42ba8398118cbb0bf36147de4efd7a5"
+    },
+    {
+      "relative_path": "results/heldout/heldout_evidence_sufficiency_review_complete.csv",
+      "category": "results/heldout",
+      "size_bytes": 42441,
+      "sha256": "1bbcb9e4b0ec448eff0f549885da84574ef59fb2237d5e41200ec14b5125af23"
+    },
+    {
+      "relative_path": "results/heldout/heldout_full_iko_v2_changed_questions.csv",
+      "category": "results/heldout",
+      "size_bytes": 1545,
+      "sha256": "69f9d674cc652664275eac97eac78be57721dcf2ea52ca56bb398841583c7d51"
+    },
+    {
+      "relative_path": "results/heldout/heldout_gold_evidence_rank_comparison.csv",
+      "category": "results/heldout",
+      "size_bytes": 1203,
+      "sha256": "1fde50644c80ee70e731824d2b8afff05004d34975f7bd785d0dcab9a236bb78"
+    },
+    {
+      "relative_path": "results/heldout/heldout_original_paired_bootstrap_ecs.csv",
+      "category": "results/heldout",
+      "size_bytes": 292,
+      "sha256": "f60eb0a0fe7af7f856de888fda632b4359c656abff5ee473f4ee11780c40b6cc"
+    },
+    {
+      "relative_path": "results/heldout/heldout_original_paired_sign_tests.csv",
+      "category": "results/heldout",
+      "size_bytes": 233,
+      "sha256": "dc98cb6b87152c9574f88f475de2728bdc3546aec2e59d3d40cad61c49e65b18"
+    },
+    {
+      "relative_path": "results/heldout/heldout_paired_effect_robustness_across_scenarios.csv",
+      "category": "results/heldout",
+      "size_bytes": 587,
+      "sha256": "a58beff5e2c8b25a51aeedfe7c181f8b2c88793bb9318941ae0b75b116d24f4b"
+    },
+    {
+      "relative_path": "results/heldout/heldout_preliminary_evidence_audit.csv",
+      "category": "results/heldout",
+      "size_bytes": 47703,
+      "sha256": "87804bc632c9d984516962d91045aead95a8c1af30c2a1ffda5446723015cc78"
+    },
+    {
+      "relative_path": "results/heldout/heldout_provisional_metrics_summary.csv",
+      "category": "results/heldout",
+      "size_bytes": 461,
+      "sha256": "f6ea9e1546cb70593f2a07d133fcadbe5808e66fcdcc5dae42926db284d18b48"
+    },
+    {
+      "relative_path": "results/heldout/heldout_provisional_question_comparison.csv",
+      "category": "results/heldout",
+      "size_bytes": 8106,
+      "sha256": "38082651b6cb19c6403b34e68f810155ea34f548333a28213e1fb1e8d274feb8"
+    },
+    {
+      "relative_path": "results/heldout/heldout_sensitivity_metrics_summary.csv",
+      "category": "results/heldout",
+      "size_bytes": 440,
+      "sha256": "f04835896e840cd3cb1a1c76b9dc39b7db73b0420c3e1e6d6ff2f010e417e599"
+    },
+    {
+      "relative_path": "results/heldout/heldout_sensitivity_question_level_changes.csv",
+      "category": "results/heldout",
+      "size_bytes": 899,
+      "sha256": "79d3c70dbff2f3e11f21c79392e4adea6f0255fcbb3a6f0c386d09fdf899a71a"
+    },
+    {
+      "relative_path": "results/heldout/heldout_sensitivity_scenario_b_summary.csv",
+      "category": "results/heldout",
+      "size_bytes": 462,
+      "sha256": "d7a49837430596a5af378d70b01a80414c6850594775e5e7008fd3428748e522"
+    },
+    {
+      "relative_path": "results/heldout/heldout_three_scenario_comparison.csv",
+      "category": "results/heldout",
+      "size_bytes": 1531,
+      "sha256": "57a3e7ad997a65de41eff75326786181f014f1f35e9244183647ff97611d9646"
+    },
+    {
+      "relative_path": "results/heldout/hybrid_rrf_provisional_question_metrics.csv",
+      "category": "results/heldout",
+      "size_bytes": 1333,
+      "sha256": "de8ae98cf6d46d9dcaf9aa35d067861cfa837026f362222344f6e6f362491a2d"
+    },
+    {
+      "relative_path": "results/heldout/hybrid_rrf_scenario_b_question_metrics.csv",
+      "category": "results/heldout",
+      "size_bytes": 1339,
+      "sha256": "aaf4a72e7cf4aa5b24760b11c51f0810e80be9662adaac764e15b84a58e419c8"
+    },
+    {
+      "relative_path": "results/heldout/hybrid_rrf_sensitivity_question_metrics.csv",
+      "category": "results/heldout",
+      "size_bytes": 1369,
+      "sha256": "96314112da02758b0fa89d434b49565046c236ca50d90945b9fcde59e93293a1"
+    },
+    {
+      "relative_path": "results/heldout/hybrid_rrf_top10.csv",
+      "category": "results/heldout",
+      "size_bytes": 125389,
+      "sha256": "f47fc495c4988b3f7ff7c67da9ba5a7502d66cb3b82207ab68e3965111d654b5"
+    },
+    {
+      "relative_path": "results/heldout/selective_iko_v2_gate_decisions.csv",
+      "category": "results/heldout",
+      "size_bytes": 1428,
+      "sha256": "2c5d394d809a3c346838543a96cd6a1a64ac05df0480bf1e543c42fa666c352c"
+    },
+    {
+      "relative_path": "results/heldout/selective_iko_v2_provisional_question_metrics.csv",
+      "category": "results/heldout",
+      "size_bytes": 1333,
+      "sha256": "0a34bf5fd0e8ea42389b6fd8949d6d80a9eb2106fcdf1af6288177eeb571cc37"
+    },
+    {
+      "relative_path": "results/heldout/selective_iko_v2_scenario_b_question_metrics.csv",
+      "category": "results/heldout",
+      "size_bytes": 1339,
+      "sha256": "044ddf0e4ddd77d39629e5095f244201733732d5935f262665930d6d05e968b7"
+    },
+    {
+      "relative_path": "results/heldout/selective_iko_v2_sensitivity_question_metrics.csv",
+      "category": "results/heldout",
+      "size_bytes": 1369,
+      "sha256": "1b03debc3f963d710fb920dcf5322c5fe599855f8706422467c9eb45553a4630"
+    },
+    {
+      "relative_path": "results/heldout/selective_iko_v2_top10.csv",
+      "category": "results/heldout",
+      "size_bytes": 137946,
+      "sha256": "ead4447432b0200584ff0f7319d043661cb8a7906e82ece696ca534dcf1ac71c"
+    },
+    {
+      "relative_path": "results/heldout/sparse_iko_provisional_question_metrics.csv",
+      "category": "results/heldout",
+      "size_bytes": 1290,
+      "sha256": "bc98b8e7f67beba3ad8668b9d274d854888e0242236fd3cc12f3423937fcadf3"
+    },
+    {
+      "relative_path": "results/heldout/sparse_iko_scenario_b_question_metrics.csv",
+      "category": "results/heldout",
+      "size_bytes": 1296,
+      "sha256": "2496a5c7fcb07013bb77ed739db28f207d13578c798f4c838967a049408f420b"
+    },
+    {
+      "relative_path": "results/heldout/sparse_iko_sensitivity_question_metrics.csv",
+      "category": "results/heldout",
+      "size_bytes": 1326,
+      "sha256": "65a6e606a5623a7075b92ab7fd28f0e81cb9d6b9186cd12903b83d7727ce2f6f"
+    },
+    {
+      "relative_path": "results/heldout/sparse_iko_top10.csv",
+      "category": "results/heldout",
+      "size_bytes": 142819,
+      "sha256": "4ed4ccf4af398c368ae0fbe4fe7df8484b2405f4f0dc2d550152b7c5fdd81250"
+    }
+  ]
+}
