@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-03",
+  "scope": "Saved-ranking metric recalculation and package consistency. No fresh embedding/retrieval run, annotation adjudication, or historical PDF preprocessing reconstruction.",
+  "closure_script": "analysis/fema_analysis_closure.py",
+  "closure_script_sha256": "885c45fc4e239b362a33eeecf7a187bac34c12a76c81695f8439d82fee54ab7c",
+  "closure_execution_exit_code": 0,
+  "csv_comparisons": [
+    {
+      "file": "01_question_evidence_profile.csv",
+      "rows": 24,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "02_topk_all_16_configurations.csv",
+      "rows": 160,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "03_question_config_metrics_at5.csv",
+      "rows": 384,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "04_verified_summary_all16.csv",
+      "rows": 16,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "05_stratified_performance.csv",
+      "rows": 352,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "06_paired_tests_with_multiple_comparisons.csv",
+      "rows": 17,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "07_candidate_promotion_and_displacement.csv",
+      "rows": 384,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "08_annotation_sensitivity_question_level.csv",
+      "rows": 1152,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "09_annotation_sensitivity_all16.csv",
+      "rows": 48,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "10_duplicate_text_sensitivity.csv",
+      "rows": 384,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "11_promoted_passage_trace.csv",
+      "rows": 310,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "12_existing_annotation_review_status.csv",
+      "rows": 24,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "13_development_heldout_contrast.csv",
+      "rows": 16,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "14_original_four_question_metrics.csv",
+      "rows": 96,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "15_original_four_verified_summary.csv",
+      "rows": 4,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "16_original_four_stratified.csv",
+      "rows": 28,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "17_original_four_paired_checks.csv",
+      "rows": 3,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "18_development_evidence_profile.csv",
+      "rows": 24,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "19_development_single_multi_performance.csv",
+      "rows": 32,
+      "comparison_to_archived": "matched"
+    },
+    {
+      "file": "20_development_vs_heldout_benchmark_composition.csv",
+      "rows": 2,
+      "comparison_to_archived": "matched"
+    }
+  ],
+  "csv_comparison_tolerance": {
+    "rtol": 1e-10,
+    "atol": 1e-12
+  },
+  "all_included_csv_files_byte_identical_to_source": true,
+  "included_csv_files": 112,
+  "notebook_cells_execution_counts_output_counts_preserved": true,
+  "notebook_count": 7,
+  "standalone_python_and_notebook_code_syntax_checks": "passed (excluding IPython magic syntax)",
+  "primary_methods_verified": [
+    "hybrid_rrf",
+    "sparse_iko",
+    "full_iko_v2",
+    "selective_iko_v2"
+  ],
+  "mechanism_grid_checks": {
+    "development": {
+      "configuration_count": 16,
+      "ranking_group_count": 384,
+      "validation_problems": [],
+      "maximum_difference_from_archived_summary": 1.1102230246251565e-16
+    },
+    "heldout": {
+      "configuration_count": 16,
+      "ranking_group_count": 384,
+      "validation_problems": [],
+      "maximum_difference_from_archived_summary": 1.1102230246251565e-16
+    }
+  },
+  "manifest_hashes": {
+    "src/retrieval.py": {
+      "present": true,
+      "matches_recorded_hash": true
+    },
+    "src/ontology.py": {
+      "present": true,
+      "matches_recorded_hash": true
+    },
+    "src/retrieval_fine_ablation.py": {
+      "present": true,
+      "matches_recorded_hash": true
+    },
+    "data/development/fema_gold_questions.csv": {
+      "present": true,
+      "matches_recorded_hash": true
+    },
+    "data/development/fema_gold_chunk_mapping_final.csv": {
+      "present": true,
+      "matches_recorded_hash": true
+    },
+    "data/heldout/heldout_multichunk_gold_final.csv": {
+      "present": true,
+      "matches_recorded_hash": true
+    },
+    "data/heldout/heldout_evidence_mapping_stage6.csv": {
+      "present": true,
+      "matches_recorded_hash": true
+    }
+  },
+  "remaining_gaps": [
+    "Historical frozen method configuration",
+    "Exact General Property source PDF",
+    "Original extraction/segmentation/overlap pipeline",
+    "Historical dependency environment and model revision",
+    "Original standalone development Sparse-IKO ranking export",
+    "Independent annotation/adjudication documentation"
+  ],
+  "public_release_pending": [
+    "Repository destination and visibility",
+    "Author-selected licensing terms",
+    "Final repository URL/release in manuscript"
+  ]
+}

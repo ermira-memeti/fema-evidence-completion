@@ -1,0 +1,7 @@
+# Inferred from imports. Unpinned and NOT verified as a complete fresh retrieval environment.
+# Missing historical configuration is a separate blocker for notebooks 01-03.
+-r requirements-analysis.txt
+rank-bm25
+sentence-transformers
+jupyterlab
+ipykernel

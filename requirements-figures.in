@@ -1,0 +1,7 @@
+# Optional figure/workbook/notebook dependencies inferred from imports.
+# Not an historical lockfile. The core CSV analysis does not need these packages.
+-r requirements-analysis.txt
+matplotlib
+openpyxl
+jupyterlab
+ipykernel
