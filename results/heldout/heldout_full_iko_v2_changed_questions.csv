@@ -1,0 +1,7 @@
+question_id,policy_code,question,hybrid_rrf_ecs,full_iko_v2_ecs,full_iko_v2_ecs_delta,sparse_iko_ecs,selective_iko_v2_ecs,gate_applied,outcome
+HO-DW-Q-MC-03,DW,"For a Coverage D—Increased Cost of Compliance claim, what overall limit applies when Coverage A and Coverage D payments are combined, and is a separate deductible charged under Coverage D?",0.5,1.0,0.5,1.0,1.0,True,IMPROVED
+HO-GP-Q-MC-06,GP,"What pollution damage is covered under the General Property Form, and how does this coverage affect the Coverage A and Coverage B limits of liability?",0.5,1.0,0.5,0.5,0.5,True,IMPROVED
+HO-RCBAP-Q-MC-07,RCBAP,"How is replacement cost determined under the RCBAP, and what conditions must be satisfied before replacement-cost benefits are paid?",0.5,1.0,0.5,0.5,0.5,False,IMPROVED
+HO-DW-Q-MC-01,DW,"Under Coverage D, what increased-cost activities may be paid for after a flood loss to a structure covered under Coverage A, and what elevation or floodproofing requirement applies in unnumbered A zones when elevation data are available?",0.6666666666666666,1.0,0.33333333333333337,1.0,0.6666666666666666,False,IMPROVED
+HO-DW-Q-MC-08,DW,"Under what circumstances is a dwelling subject to Actual Cash Value Loss Settlement, and how is the payable amount determined?",0.25,0.5,0.25,0.25,0.25,False,IMPROVED
+HO-GP-Q-MC-08,GP,"When does Increased Cost of Compliance (ICC) coverage not apply because of community-derived flood elevations, and what compliance activities remain eligible under Coverage D?",1.0,0.5,-0.5,1.0,1.0,False,DECLINED

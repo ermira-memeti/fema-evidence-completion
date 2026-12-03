@@ -1,0 +1,4 @@
+﻿Method,Questions,Improved,Declined,Tied,Mean_ECS_Difference,Exact_Sign_Test_p
+Sparse-IKO,24,3,0,21,0.05555555555555556,0.25
+Full-IKO-V2,24,5,1,18,0.06597222222222222,0.21875
+Selective-IKO-V2,24,1,0,23,0.020833333333333332,1.0

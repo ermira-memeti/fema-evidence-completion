@@ -1,0 +1,16 @@
+question_id,gold_chunk_id,hybrid_rrf_rank,sparse_iko_rank,full_iko_v2_rank,selective_iko_v2_rank
+HO-DW-Q-MC-01,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,6.0,5.0,4.0,6.0
+HO-DW-Q-MC-01,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c009,2.0,3.0,2.0,2.0
+HO-DW-Q-MC-01,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c010,1.0,1.0,1.0,1.0
+HO-DW-Q-MC-03,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c009,2.0,2.0,2.0,2.0
+HO-DW-Q-MC-03,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,6.0,5.0,4.0,5.0
+HO-DW-Q-MC-08,GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c005,1.0,1.0,1.0,1.0
+HO-DW-Q-MC-08,GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,8.0,8.0,4.0,8.0
+HO-DW-Q-MC-08,GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c001,,,,
+HO-DW-Q-MC-08,GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c002,,,,
+HO-GP-Q-MC-06,F-123_GeneralProperty_SFIP_102015.pdf::p9::c011,2.0,2.0,2.0,2.0
+HO-GP-Q-MC-06,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,10.0,7.0,5.0,10.0
+HO-GP-Q-MC-08,F-123_GeneralProperty_SFIP_102015.pdf::p11::c003,1.0,1.0,1.0,1.0
+HO-GP-Q-MC-08,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,5.0,5.0,6.0,5.0
+HO-RCBAP-Q-MC-07,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,,9.0,4.0,
+HO-RCBAP-Q-MC-07,FEMA_RCBAP_SFIP_2021.pdf::p26::c007,4.0,5.0,5.0,4.0
