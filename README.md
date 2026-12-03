@@ -90,6 +90,3 @@ Notebook outputs and execution counts are preserved. Local machine/user path pre
 
 Caches, checkpoint copies, unused scratch notebooks, old manuscripts, large unrelated manuals and a redundant nested archive were excluded. The original uploaded archive was not modified. The preparation ledger documents every exclusion.
 
-## Before public release
-
-Choose the repository owner, visibility, release identifier and licensing terms. Review `LICENSE_STATUS.txt`; this package has not assigned a license. Add the final repository URL and release to the manuscript's data/code availability statement. The README should continue to distinguish saved-output analysis, retrieval re-execution and historical PDF-to-ranking reconstruction.
