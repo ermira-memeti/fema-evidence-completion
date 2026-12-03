@@ -1,0 +1,353 @@
+stratum_type,stratum_value,configuration,method_label,questions,complete_at5,ecs_at5,hit_at5,mrr_at5
+evidence_size_stratum,2 chunks,E0_C0_A0_R0,Hybrid-RRF,19,0.5263157894736842,0.6578947368421053,0.7894736842105263,0.5482456140350876
+evidence_size_stratum,2 chunks,E0_C0_A0_R1,E0_C0_A0_R1,19,0.47368421052631576,0.6578947368421053,0.8421052631578947,0.5587719298245615
+evidence_size_stratum,2 chunks,E0_C0_A1_R0,Adjacency only,19,0.6842105263157895,0.7631578947368421,0.8421052631578947,0.5587719298245615
+evidence_size_stratum,2 chunks,E0_C0_A1_R1,Structure only,19,0.5789473684210527,0.7105263157894737,0.8421052631578947,0.5587719298245615
+evidence_size_stratum,2 chunks,E0_C1_A0_R0,E0_C1_A0_R0,19,0.5789473684210527,0.6842105263157895,0.7894736842105263,0.5482456140350876
+evidence_size_stratum,2 chunks,E0_C1_A0_R1,E0_C1_A0_R1,19,0.5263157894736842,0.6578947368421053,0.7894736842105263,0.5482456140350876
+evidence_size_stratum,2 chunks,E0_C1_A1_R0,Concept + adjacency (no expansion),19,0.6842105263157895,0.7631578947368421,0.8421052631578947,0.5614035087719298
+evidence_size_stratum,2 chunks,E0_C1_A1_R1,E0_C1_A1_R1,19,0.631578947368421,0.7105263157894737,0.7894736842105263,0.5482456140350876
+evidence_size_stratum,2 chunks,E1_C0_A0_R0,E1_C0_A0_R0,19,0.5263157894736842,0.6578947368421053,0.7894736842105263,0.5482456140350876
+evidence_size_stratum,2 chunks,E1_C0_A0_R1,E1_C0_A0_R1,19,0.47368421052631576,0.6578947368421053,0.8421052631578947,0.5587719298245615
+evidence_size_stratum,2 chunks,E1_C0_A1_R0,E1_C0_A1_R0,19,0.631578947368421,0.7368421052631579,0.8421052631578947,0.5587719298245615
+evidence_size_stratum,2 chunks,E1_C0_A1_R1,E1_C0_A1_R1,19,0.5789473684210527,0.6842105263157895,0.7894736842105263,0.5482456140350876
+evidence_size_stratum,2 chunks,E1_C1_A0_R0,E1_C1_A0_R0,19,0.5789473684210527,0.6842105263157895,0.7894736842105263,0.5482456140350876
+evidence_size_stratum,2 chunks,E1_C1_A0_R1,E1_C1_A0_R1,19,0.5263157894736842,0.6578947368421053,0.7894736842105263,0.5482456140350876
+evidence_size_stratum,2 chunks,E1_C1_A1_R0,E1_C1_A1_R0,19,0.631578947368421,0.7368421052631579,0.8421052631578947,0.5614035087719298
+evidence_size_stratum,2 chunks,E1_C1_A1_R1,Full-IKO-V2,19,0.631578947368421,0.7105263157894737,0.7894736842105263,0.5482456140350876
+evidence_size_stratum,3-5 chunks,E0_C0_A0_R0,Hybrid-RRF,5,0.2,0.6033333333333333,1.0,1.0
+evidence_size_stratum,3-5 chunks,E0_C0_A0_R1,E0_C0_A0_R1,5,0.2,0.5533333333333333,1.0,1.0
+evidence_size_stratum,3-5 chunks,E0_C0_A1_R0,Adjacency only,5,0.4,0.76,1.0,1.0
+evidence_size_stratum,3-5 chunks,E0_C0_A1_R1,Structure only,5,0.4,0.76,1.0,1.0
+evidence_size_stratum,3-5 chunks,E0_C1_A0_R0,E0_C1_A0_R0,5,0.2,0.6033333333333333,1.0,1.0
+evidence_size_stratum,3-5 chunks,E0_C1_A0_R1,E0_C1_A0_R1,5,0.2,0.5533333333333333,1.0,1.0
+evidence_size_stratum,3-5 chunks,E0_C1_A1_R0,Concept + adjacency (no expansion),5,0.4,0.72,1.0,1.0
+evidence_size_stratum,3-5 chunks,E0_C1_A1_R1,E0_C1_A1_R1,5,0.4,0.72,1.0,1.0
+evidence_size_stratum,3-5 chunks,E1_C0_A0_R0,E1_C0_A0_R0,5,0.2,0.6033333333333333,1.0,1.0
+evidence_size_stratum,3-5 chunks,E1_C0_A0_R1,E1_C0_A0_R1,5,0.2,0.5533333333333333,1.0,1.0
+evidence_size_stratum,3-5 chunks,E1_C0_A1_R0,E1_C0_A1_R0,5,0.4,0.76,1.0,1.0
+evidence_size_stratum,3-5 chunks,E1_C0_A1_R1,E1_C0_A1_R1,5,0.4,0.76,1.0,1.0
+evidence_size_stratum,3-5 chunks,E1_C1_A0_R0,E1_C1_A0_R0,5,0.2,0.6033333333333333,1.0,1.0
+evidence_size_stratum,3-5 chunks,E1_C1_A0_R1,E1_C1_A0_R1,5,0.2,0.5533333333333333,1.0,1.0
+evidence_size_stratum,3-5 chunks,E1_C1_A1_R0,E1_C1_A1_R0,5,0.4,0.72,1.0,1.0
+evidence_size_stratum,3-5 chunks,E1_C1_A1_R1,Full-IKO-V2,5,0.4,0.72,1.0,1.0
+has_adjacent_gold_pair,False,E0_C0_A0_R0,Hybrid-RRF,7,0.7142857142857143,0.7857142857142857,0.8571428571428571,0.5476190476190476
+has_adjacent_gold_pair,False,E0_C0_A0_R1,E0_C0_A0_R1,7,0.7142857142857143,0.8571428571428571,1.0,0.5761904761904761
+has_adjacent_gold_pair,False,E0_C0_A1_R0,Adjacency only,7,0.7142857142857143,0.8571428571428571,1.0,0.5833333333333333
+has_adjacent_gold_pair,False,E0_C0_A1_R1,Structure only,7,0.5714285714285714,0.7857142857142857,1.0,0.5833333333333333
+has_adjacent_gold_pair,False,E0_C1_A0_R0,E0_C1_A0_R0,7,0.7142857142857143,0.7857142857142857,0.8571428571428571,0.5476190476190476
+has_adjacent_gold_pair,False,E0_C1_A0_R1,E0_C1_A0_R1,7,0.7142857142857143,0.7857142857142857,0.8571428571428571,0.5476190476190476
+has_adjacent_gold_pair,False,E0_C1_A1_R0,Concept + adjacency (no expansion),7,0.7142857142857143,0.8571428571428571,1.0,0.5833333333333333
+has_adjacent_gold_pair,False,E0_C1_A1_R1,E0_C1_A1_R1,7,0.5714285714285714,0.7142857142857143,0.8571428571428571,0.5476190476190476
+has_adjacent_gold_pair,False,E1_C0_A0_R0,E1_C0_A0_R0,7,0.7142857142857143,0.7857142857142857,0.8571428571428571,0.5476190476190476
+has_adjacent_gold_pair,False,E1_C0_A0_R1,E1_C0_A0_R1,7,0.7142857142857143,0.8571428571428571,1.0,0.5761904761904761
+has_adjacent_gold_pair,False,E1_C0_A1_R0,E1_C0_A1_R0,7,0.5714285714285714,0.7857142857142857,1.0,0.5833333333333333
+has_adjacent_gold_pair,False,E1_C0_A1_R1,E1_C0_A1_R1,7,0.5714285714285714,0.7857142857142857,1.0,0.5833333333333333
+has_adjacent_gold_pair,False,E1_C1_A0_R0,E1_C1_A0_R0,7,0.7142857142857143,0.7857142857142857,0.8571428571428571,0.5476190476190476
+has_adjacent_gold_pair,False,E1_C1_A0_R1,E1_C1_A0_R1,7,0.7142857142857143,0.7857142857142857,0.8571428571428571,0.5476190476190476
+has_adjacent_gold_pair,False,E1_C1_A1_R0,E1_C1_A1_R0,7,0.5714285714285714,0.7857142857142857,1.0,0.5833333333333333
+has_adjacent_gold_pair,False,E1_C1_A1_R1,Full-IKO-V2,7,0.5714285714285714,0.7142857142857143,0.8571428571428571,0.5476190476190476
+has_adjacent_gold_pair,True,E0_C0_A0_R0,Hybrid-RRF,17,0.35294117647058826,0.5892156862745097,0.8235294117647058,0.6813725490196078
+has_adjacent_gold_pair,True,E0_C0_A0_R1,E0_C0_A0_R1,17,0.29411764705882354,0.5450980392156862,0.8235294117647058,0.6813725490196078
+has_adjacent_gold_pair,True,E0_C0_A1_R0,Adjacency only,17,0.5882352941176471,0.723529411764706,0.8235294117647058,0.6784313725490196
+has_adjacent_gold_pair,True,E0_C0_A1_R1,Structure only,17,0.5294117647058824,0.6941176470588236,0.8235294117647058,0.6784313725490196
+has_adjacent_gold_pair,True,E0_C1_A0_R0,E0_C1_A0_R0,17,0.4117647058823529,0.6186274509803921,0.8235294117647058,0.6813725490196078
+has_adjacent_gold_pair,True,E0_C1_A0_R1,E0_C1_A0_R1,17,0.35294117647058826,0.5745098039215686,0.8235294117647058,0.6813725490196078
+has_adjacent_gold_pair,True,E0_C1_A1_R0,Concept + adjacency (no expansion),17,0.5882352941176471,0.711764705882353,0.8235294117647058,0.6813725490196078
+has_adjacent_gold_pair,True,E0_C1_A1_R1,E0_C1_A1_R1,17,0.5882352941176471,0.711764705882353,0.8235294117647058,0.6813725490196078
+has_adjacent_gold_pair,True,E1_C0_A0_R0,E1_C0_A0_R0,17,0.35294117647058826,0.5892156862745097,0.8235294117647058,0.6813725490196078
+has_adjacent_gold_pair,True,E1_C0_A0_R1,E1_C0_A0_R1,17,0.29411764705882354,0.5450980392156862,0.8235294117647058,0.6813725490196078
+has_adjacent_gold_pair,True,E1_C0_A1_R0,E1_C0_A1_R0,17,0.5882352941176471,0.723529411764706,0.8235294117647058,0.6784313725490196
+has_adjacent_gold_pair,True,E1_C0_A1_R1,E1_C0_A1_R1,17,0.5294117647058824,0.6647058823529413,0.7647058823529411,0.6666666666666666
+has_adjacent_gold_pair,True,E1_C1_A0_R0,E1_C1_A0_R0,17,0.4117647058823529,0.6186274509803921,0.8235294117647058,0.6813725490196078
+has_adjacent_gold_pair,True,E1_C1_A0_R1,E1_C1_A0_R1,17,0.35294117647058826,0.5745098039215686,0.8235294117647058,0.6813725490196078
+has_adjacent_gold_pair,True,E1_C1_A1_R0,E1_C1_A1_R0,17,0.5882352941176471,0.711764705882353,0.8235294117647058,0.6813725490196078
+has_adjacent_gold_pair,True,E1_C1_A1_R1,Full-IKO-V2,17,0.5882352941176471,0.711764705882353,0.8235294117647058,0.6813725490196078
+locality_stratum,cross-page,E0_C0_A0_R0,Hybrid-RRF,1,0.0,0.25,1.0,1.0
+locality_stratum,cross-page,E0_C0_A0_R1,E0_C0_A0_R1,1,0.0,0.25,1.0,1.0
+locality_stratum,cross-page,E0_C0_A1_R0,Adjacency only,1,0.0,0.5,1.0,1.0
+locality_stratum,cross-page,E0_C0_A1_R1,Structure only,1,0.0,0.5,1.0,1.0
+locality_stratum,cross-page,E0_C1_A0_R0,E0_C1_A0_R0,1,0.0,0.25,1.0,1.0
+locality_stratum,cross-page,E0_C1_A0_R1,E0_C1_A0_R1,1,0.0,0.25,1.0,1.0
+locality_stratum,cross-page,E0_C1_A1_R0,Concept + adjacency (no expansion),1,0.0,0.5,1.0,1.0
+locality_stratum,cross-page,E0_C1_A1_R1,E0_C1_A1_R1,1,0.0,0.5,1.0,1.0
+locality_stratum,cross-page,E1_C0_A0_R0,E1_C0_A0_R0,1,0.0,0.25,1.0,1.0
+locality_stratum,cross-page,E1_C0_A0_R1,E1_C0_A0_R1,1,0.0,0.25,1.0,1.0
+locality_stratum,cross-page,E1_C0_A1_R0,E1_C0_A1_R0,1,0.0,0.5,1.0,1.0
+locality_stratum,cross-page,E1_C0_A1_R1,E1_C0_A1_R1,1,0.0,0.5,1.0,1.0
+locality_stratum,cross-page,E1_C1_A0_R0,E1_C1_A0_R0,1,0.0,0.25,1.0,1.0
+locality_stratum,cross-page,E1_C1_A0_R1,E1_C1_A0_R1,1,0.0,0.25,1.0,1.0
+locality_stratum,cross-page,E1_C1_A1_R0,E1_C1_A1_R0,1,0.0,0.5,1.0,1.0
+locality_stratum,cross-page,E1_C1_A1_R1,Full-IKO-V2,1,0.0,0.5,1.0,1.0
+locality_stratum,same-page,E0_C0_A0_R0,Hybrid-RRF,23,0.4782608695652174,0.6637681159420289,0.8260869565217391,0.6268115942028986
+locality_stratum,same-page,E0_C0_A0_R1,E0_C0_A0_R1,23,0.43478260869565216,0.6528985507246376,0.8695652173913043,0.6355072463768117
+locality_stratum,same-page,E0_C0_A1_R0,Adjacency only,23,0.6521739130434783,0.773913043478261,0.8695652173913043,0.6355072463768116
+locality_stratum,same-page,E0_C0_A1_R1,Structure only,23,0.5652173913043478,0.7304347826086957,0.8695652173913043,0.6355072463768116
+locality_stratum,same-page,E0_C1_A0_R0,E0_C1_A0_R0,23,0.5217391304347826,0.6855072463768116,0.8260869565217391,0.6268115942028986
+locality_stratum,same-page,E0_C1_A0_R1,E0_C1_A0_R1,23,0.4782608695652174,0.6528985507246376,0.8260869565217391,0.6268115942028986
+locality_stratum,same-page,E0_C1_A1_R0,Concept + adjacency (no expansion),23,0.6521739130434783,0.7652173913043478,0.8695652173913043,0.6376811594202898
+locality_stratum,same-page,E0_C1_A1_R1,E0_C1_A1_R1,23,0.6086956521739131,0.7217391304347827,0.8260869565217391,0.6268115942028986
+locality_stratum,same-page,E1_C0_A0_R0,E1_C0_A0_R0,23,0.4782608695652174,0.6637681159420289,0.8260869565217391,0.6268115942028986
+locality_stratum,same-page,E1_C0_A0_R1,E1_C0_A0_R1,23,0.43478260869565216,0.6528985507246376,0.8695652173913043,0.6355072463768117
+locality_stratum,same-page,E1_C0_A1_R0,E1_C0_A1_R0,23,0.6086956521739131,0.7521739130434782,0.8695652173913043,0.6355072463768116
+locality_stratum,same-page,E1_C0_A1_R1,E1_C0_A1_R1,23,0.5652173913043478,0.7086956521739131,0.8260869565217391,0.6268115942028986
+locality_stratum,same-page,E1_C1_A0_R0,E1_C1_A0_R0,23,0.5217391304347826,0.6855072463768116,0.8260869565217391,0.6268115942028986
+locality_stratum,same-page,E1_C1_A0_R1,E1_C1_A0_R1,23,0.4782608695652174,0.6528985507246376,0.8260869565217391,0.6268115942028986
+locality_stratum,same-page,E1_C1_A1_R0,E1_C1_A1_R0,23,0.6086956521739131,0.7434782608695653,0.8695652173913043,0.6376811594202898
+locality_stratum,same-page,E1_C1_A1_R1,Full-IKO-V2,23,0.6086956521739131,0.7217391304347827,0.8260869565217391,0.6268115942028986
+policy_code,DW,E0_C0_A0_R0,Hybrid-RRF,8,0.25,0.5520833333333333,0.875,0.6666666666666666
+policy_code,DW,E0_C0_A0_R1,E0_C0_A0_R1,8,0.25,0.5520833333333333,0.875,0.6666666666666666
+policy_code,DW,E0_C0_A1_R0,Adjacency only,8,0.625,0.75,0.875,0.6666666666666666
+policy_code,DW,E0_C0_A1_R1,Structure only,8,0.5,0.6875,0.875,0.6666666666666666
+policy_code,DW,E0_C1_A0_R0,E0_C1_A0_R0,8,0.25,0.5520833333333333,0.875,0.6666666666666666
+policy_code,DW,E0_C1_A0_R1,E0_C1_A0_R1,8,0.25,0.5520833333333333,0.875,0.6666666666666666
+policy_code,DW,E0_C1_A1_R0,Concept + adjacency (no expansion),8,0.5,0.6875,0.875,0.6666666666666666
+policy_code,DW,E0_C1_A1_R1,E0_C1_A1_R1,8,0.5,0.6875,0.875,0.6666666666666666
+policy_code,DW,E1_C0_A0_R0,E1_C0_A0_R0,8,0.25,0.5520833333333333,0.875,0.6666666666666666
+policy_code,DW,E1_C0_A0_R1,E1_C0_A0_R1,8,0.25,0.5520833333333333,0.875,0.6666666666666666
+policy_code,DW,E1_C0_A1_R0,E1_C0_A1_R0,8,0.625,0.75,0.875,0.6666666666666666
+policy_code,DW,E1_C0_A1_R1,E1_C0_A1_R1,8,0.5,0.6875,0.875,0.6666666666666666
+policy_code,DW,E1_C1_A0_R0,E1_C1_A0_R0,8,0.25,0.5520833333333333,0.875,0.6666666666666666
+policy_code,DW,E1_C1_A0_R1,E1_C1_A0_R1,8,0.25,0.5520833333333333,0.875,0.6666666666666666
+policy_code,DW,E1_C1_A1_R0,E1_C1_A1_R0,8,0.5,0.6875,0.875,0.6666666666666666
+policy_code,DW,E1_C1_A1_R1,Full-IKO-V2,8,0.5,0.6875,0.875,0.6666666666666666
+policy_code,GP,E0_C0_A0_R0,Hybrid-RRF,8,0.625,0.6875,0.75,0.5416666666666667
+policy_code,GP,E0_C0_A0_R1,E0_C0_A0_R1,8,0.5,0.6875,0.875,0.5666666666666667
+policy_code,GP,E0_C0_A1_R0,Adjacency only,8,0.75,0.8125,0.875,0.5729166666666667
+policy_code,GP,E0_C0_A1_R1,Structure only,8,0.625,0.75,0.875,0.5729166666666667
+policy_code,GP,E0_C1_A0_R0,E0_C1_A0_R0,8,0.625,0.6875,0.75,0.5416666666666667
+policy_code,GP,E0_C1_A0_R1,E0_C1_A0_R1,8,0.5,0.625,0.75,0.5416666666666667
+policy_code,GP,E0_C1_A1_R0,Concept + adjacency (no expansion),8,0.75,0.8125,0.875,0.5729166666666667
+policy_code,GP,E0_C1_A1_R1,E0_C1_A1_R1,8,0.625,0.6875,0.75,0.5416666666666667
+policy_code,GP,E1_C0_A0_R0,E1_C0_A0_R0,8,0.625,0.6875,0.75,0.5416666666666667
+policy_code,GP,E1_C0_A0_R1,E1_C0_A0_R1,8,0.5,0.6875,0.875,0.5666666666666667
+policy_code,GP,E1_C0_A1_R0,E1_C0_A1_R0,8,0.625,0.75,0.875,0.5729166666666667
+policy_code,GP,E1_C0_A1_R1,E1_C0_A1_R1,8,0.625,0.75,0.875,0.5729166666666667
+policy_code,GP,E1_C1_A0_R0,E1_C1_A0_R0,8,0.625,0.6875,0.75,0.5416666666666667
+policy_code,GP,E1_C1_A0_R1,E1_C1_A0_R1,8,0.5,0.625,0.75,0.5416666666666667
+policy_code,GP,E1_C1_A1_R0,E1_C1_A1_R0,8,0.625,0.75,0.875,0.5729166666666667
+policy_code,GP,E1_C1_A1_R1,Full-IKO-V2,8,0.625,0.6875,0.75,0.5416666666666667
+policy_code,RCBAP,E0_C0_A0_R0,Hybrid-RRF,8,0.5,0.7,0.875,0.71875
+policy_code,RCBAP,E0_C0_A0_R1,E0_C0_A0_R1,8,0.5,0.66875,0.875,0.71875
+policy_code,RCBAP,E0_C0_A1_R0,Adjacency only,8,0.5,0.725,0.875,0.7125
+policy_code,RCBAP,E0_C0_A1_R1,Structure only,8,0.5,0.725,0.875,0.7125
+policy_code,RCBAP,E0_C1_A0_R0,E0_C1_A0_R0,8,0.625,0.7625,0.875,0.71875
+policy_code,RCBAP,E0_C1_A0_R1,E0_C1_A0_R1,8,0.625,0.73125,0.875,0.71875
+policy_code,RCBAP,E0_C1_A1_R0,Concept + adjacency (no expansion),8,0.625,0.7625,0.875,0.71875
+policy_code,RCBAP,E0_C1_A1_R1,E0_C1_A1_R1,8,0.625,0.7625,0.875,0.71875
+policy_code,RCBAP,E1_C0_A0_R0,E1_C0_A0_R0,8,0.5,0.7,0.875,0.71875
+policy_code,RCBAP,E1_C0_A0_R1,E1_C0_A0_R1,8,0.5,0.66875,0.875,0.71875
+policy_code,RCBAP,E1_C0_A1_R0,E1_C0_A1_R0,8,0.5,0.725,0.875,0.7125
+policy_code,RCBAP,E1_C0_A1_R1,E1_C0_A1_R1,8,0.5,0.6625,0.75,0.6875
+policy_code,RCBAP,E1_C1_A0_R0,E1_C1_A0_R0,8,0.625,0.7625,0.875,0.71875
+policy_code,RCBAP,E1_C1_A0_R1,E1_C1_A0_R1,8,0.625,0.73125,0.875,0.71875
+policy_code,RCBAP,E1_C1_A1_R0,E1_C1_A1_R0,8,0.625,0.7625,0.875,0.71875
+policy_code,RCBAP,E1_C1_A1_R1,Full-IKO-V2,8,0.625,0.7625,0.875,0.71875
+source_candidate_reference_flag,False,E0_C0_A0_R0,Hybrid-RRF,3,0.3333333333333333,0.6666666666666666,1.0,0.75
+source_candidate_reference_flag,False,E0_C0_A0_R1,E0_C0_A0_R1,3,0.3333333333333333,0.6666666666666666,1.0,0.75
+source_candidate_reference_flag,False,E0_C0_A1_R0,Adjacency only,3,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+source_candidate_reference_flag,False,E0_C0_A1_R1,Structure only,3,0.3333333333333333,0.5,0.6666666666666666,0.6666666666666666
+source_candidate_reference_flag,False,E0_C1_A0_R0,E0_C1_A0_R0,3,0.6666666666666666,0.8333333333333334,1.0,0.75
+source_candidate_reference_flag,False,E0_C1_A0_R1,E0_C1_A0_R1,3,0.6666666666666666,0.8333333333333334,1.0,0.75
+source_candidate_reference_flag,False,E0_C1_A1_R0,Concept + adjacency (no expansion),3,0.6666666666666666,0.8333333333333334,1.0,0.75
+source_candidate_reference_flag,False,E0_C1_A1_R1,E0_C1_A1_R1,3,0.6666666666666666,0.8333333333333334,1.0,0.75
+source_candidate_reference_flag,False,E1_C0_A0_R0,E1_C0_A0_R0,3,0.3333333333333333,0.6666666666666666,1.0,0.75
+source_candidate_reference_flag,False,E1_C0_A0_R1,E1_C0_A0_R1,3,0.3333333333333333,0.6666666666666666,1.0,0.75
+source_candidate_reference_flag,False,E1_C0_A1_R0,E1_C0_A1_R0,3,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+source_candidate_reference_flag,False,E1_C0_A1_R1,E1_C0_A1_R1,3,0.3333333333333333,0.5,0.6666666666666666,0.6666666666666666
+source_candidate_reference_flag,False,E1_C1_A0_R0,E1_C1_A0_R0,3,0.6666666666666666,0.8333333333333334,1.0,0.75
+source_candidate_reference_flag,False,E1_C1_A0_R1,E1_C1_A0_R1,3,0.6666666666666666,0.8333333333333334,1.0,0.75
+source_candidate_reference_flag,False,E1_C1_A1_R0,E1_C1_A1_R0,3,0.6666666666666666,0.8333333333333334,1.0,0.75
+source_candidate_reference_flag,False,E1_C1_A1_R1,Full-IKO-V2,3,0.6666666666666666,0.8333333333333334,1.0,0.75
+source_candidate_reference_flag,True,E0_C0_A0_R0,Hybrid-RRF,21,0.47619047619047616,0.6436507936507936,0.8095238095238095,0.626984126984127
+source_candidate_reference_flag,True,E0_C0_A0_R1,E0_C0_A0_R1,21,0.42857142857142855,0.6317460317460317,0.8571428571428571,0.6365079365079366
+source_candidate_reference_flag,True,E0_C0_A1_R0,Adjacency only,21,0.6190476190476191,0.7761904761904762,0.9047619047619048,0.6484126984126983
+source_candidate_reference_flag,True,E0_C0_A1_R1,Structure only,21,0.5714285714285714,0.7523809523809524,0.9047619047619048,0.6484126984126983
+source_candidate_reference_flag,True,E0_C1_A0_R0,E0_C1_A0_R0,21,0.47619047619047616,0.6436507936507936,0.8095238095238095,0.626984126984127
+source_candidate_reference_flag,True,E0_C1_A0_R1,E0_C1_A0_R1,21,0.42857142857142855,0.6079365079365079,0.8095238095238095,0.626984126984127
+source_candidate_reference_flag,True,E0_C1_A1_R0,Concept + adjacency (no expansion),21,0.6190476190476191,0.7428571428571429,0.8571428571428571,0.6388888888888888
+source_candidate_reference_flag,True,E0_C1_A1_R1,E0_C1_A1_R1,21,0.5714285714285714,0.6952380952380952,0.8095238095238095,0.626984126984127
+source_candidate_reference_flag,True,E1_C0_A0_R0,E1_C0_A0_R0,21,0.47619047619047616,0.6436507936507936,0.8095238095238095,0.626984126984127
+source_candidate_reference_flag,True,E1_C0_A0_R1,E1_C0_A0_R1,21,0.42857142857142855,0.6317460317460317,0.8571428571428571,0.6365079365079366
+source_candidate_reference_flag,True,E1_C0_A1_R0,E1_C0_A1_R0,21,0.5714285714285714,0.7523809523809524,0.9047619047619048,0.6484126984126983
+source_candidate_reference_flag,True,E1_C0_A1_R1,E1_C0_A1_R1,21,0.5714285714285714,0.7285714285714286,0.8571428571428571,0.6388888888888888
+source_candidate_reference_flag,True,E1_C1_A0_R0,E1_C1_A0_R0,21,0.47619047619047616,0.6436507936507936,0.8095238095238095,0.626984126984127
+source_candidate_reference_flag,True,E1_C1_A0_R1,E1_C1_A0_R1,21,0.42857142857142855,0.6079365079365079,0.8095238095238095,0.626984126984127
+source_candidate_reference_flag,True,E1_C1_A1_R0,E1_C1_A1_R0,21,0.5714285714285714,0.719047619047619,0.8571428571428571,0.6388888888888888
+source_candidate_reference_flag,True,E1_C1_A1_R1,Full-IKO-V2,21,0.5714285714285714,0.6952380952380952,0.8095238095238095,0.626984126984127
+source_candidate_relation,coverage_to_condition,E0_C0_A0_R0,Hybrid-RRF,2,0.0,0.3333333333333333,0.5,0.5
+source_candidate_relation,coverage_to_condition,E0_C0_A0_R1,E0_C0_A0_R1,2,0.0,0.3333333333333333,0.5,0.5
+source_candidate_relation,coverage_to_condition,E0_C0_A1_R0,Adjacency only,2,0.5,0.5,0.5,0.5
+source_candidate_relation,coverage_to_condition,E0_C0_A1_R1,Structure only,2,0.5,0.5,0.5,0.5
+source_candidate_relation,coverage_to_condition,E0_C1_A0_R0,E0_C1_A0_R0,2,0.0,0.3333333333333333,0.5,0.5
+source_candidate_relation,coverage_to_condition,E0_C1_A0_R1,E0_C1_A0_R1,2,0.0,0.3333333333333333,0.5,0.5
+source_candidate_relation,coverage_to_condition,E0_C1_A1_R0,Concept + adjacency (no expansion),2,0.5,0.5,0.5,0.5
+source_candidate_relation,coverage_to_condition,E0_C1_A1_R1,E0_C1_A1_R1,2,0.5,0.5,0.5,0.5
+source_candidate_relation,coverage_to_condition,E1_C0_A0_R0,E1_C0_A0_R0,2,0.0,0.3333333333333333,0.5,0.5
+source_candidate_relation,coverage_to_condition,E1_C0_A0_R1,E1_C0_A0_R1,2,0.0,0.3333333333333333,0.5,0.5
+source_candidate_relation,coverage_to_condition,E1_C0_A1_R0,E1_C0_A1_R0,2,0.5,0.5,0.5,0.5
+source_candidate_relation,coverage_to_condition,E1_C0_A1_R1,E1_C0_A1_R1,2,0.5,0.5,0.5,0.5
+source_candidate_relation,coverage_to_condition,E1_C1_A0_R0,E1_C1_A0_R0,2,0.0,0.3333333333333333,0.5,0.5
+source_candidate_relation,coverage_to_condition,E1_C1_A0_R1,E1_C1_A0_R1,2,0.0,0.3333333333333333,0.5,0.5
+source_candidate_relation,coverage_to_condition,E1_C1_A1_R0,E1_C1_A1_R0,2,0.5,0.5,0.5,0.5
+source_candidate_relation,coverage_to_condition,E1_C1_A1_R1,Full-IKO-V2,2,0.5,0.5,0.5,0.5
+source_candidate_relation,coverage_to_deductible,E0_C0_A0_R0,Hybrid-RRF,3,0.6666666666666666,0.8333333333333334,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E0_C0_A0_R1,E0_C0_A0_R1,3,0.6666666666666666,0.8333333333333334,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E0_C0_A1_R0,Adjacency only,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E0_C0_A1_R1,Structure only,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E0_C1_A0_R0,E0_C1_A0_R0,3,0.6666666666666666,0.8333333333333334,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E0_C1_A0_R1,E0_C1_A0_R1,3,0.6666666666666666,0.8333333333333334,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E0_C1_A1_R0,Concept + adjacency (no expansion),3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E0_C1_A1_R1,E0_C1_A1_R1,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E1_C0_A0_R0,E1_C0_A0_R0,3,0.6666666666666666,0.8333333333333334,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E1_C0_A0_R1,E1_C0_A0_R1,3,0.6666666666666666,0.8333333333333334,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E1_C0_A1_R0,E1_C0_A1_R0,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E1_C0_A1_R1,E1_C0_A1_R1,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E1_C1_A0_R0,E1_C1_A0_R0,3,0.6666666666666666,0.8333333333333334,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E1_C1_A0_R1,E1_C1_A0_R1,3,0.6666666666666666,0.8333333333333334,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E1_C1_A1_R0,E1_C1_A1_R0,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_deductible,E1_C1_A1_R1,Full-IKO-V2,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,coverage_to_exception,E0_C0_A0_R0,Hybrid-RRF,2,0.5,0.8,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E0_C0_A0_R1,E0_C0_A0_R1,2,0.0,0.55,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E0_C0_A1_R0,Adjacency only,2,0.5,0.9,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E0_C0_A1_R1,Structure only,2,0.5,0.9,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E0_C1_A0_R0,E0_C1_A0_R0,2,0.5,0.8,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E0_C1_A0_R1,E0_C1_A0_R1,2,0.0,0.55,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E0_C1_A1_R0,Concept + adjacency (no expansion),2,0.5,0.8,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E0_C1_A1_R1,E0_C1_A1_R1,2,0.5,0.8,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E1_C0_A0_R0,E1_C0_A0_R0,2,0.5,0.8,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E1_C0_A0_R1,E1_C0_A0_R1,2,0.0,0.55,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E1_C0_A1_R0,E1_C0_A1_R0,2,0.5,0.9,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E1_C0_A1_R1,E1_C0_A1_R1,2,0.5,0.9,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E1_C1_A0_R0,E1_C1_A0_R0,2,0.5,0.8,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E1_C1_A0_R1,E1_C1_A0_R1,2,0.0,0.55,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E1_C1_A1_R0,E1_C1_A1_R0,2,0.5,0.8,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exception,E1_C1_A1_R1,Full-IKO-V2,2,0.5,0.8,1.0,0.6666666666666666
+source_candidate_relation,coverage_to_exclusion,E0_C0_A0_R0,Hybrid-RRF,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E0_C0_A0_R1,E0_C0_A0_R1,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E0_C0_A1_R0,Adjacency only,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E0_C0_A1_R1,Structure only,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E0_C1_A0_R0,E0_C1_A0_R0,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E0_C1_A0_R1,E0_C1_A0_R1,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E0_C1_A1_R0,Concept + adjacency (no expansion),2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E0_C1_A1_R1,E0_C1_A1_R1,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E1_C0_A0_R0,E1_C0_A0_R0,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E1_C0_A0_R1,E1_C0_A0_R1,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E1_C0_A1_R0,E1_C0_A1_R0,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E1_C0_A1_R1,E1_C0_A1_R1,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E1_C1_A0_R0,E1_C1_A0_R0,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E1_C1_A0_R1,E1_C1_A0_R1,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E1_C1_A1_R0,E1_C1_A1_R0,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_exclusion,E1_C1_A1_R1,Full-IKO-V2,2,1.0,1.0,1.0,1.0
+source_candidate_relation,coverage_to_limit,E0_C0_A0_R0,Hybrid-RRF,3,0.0,0.16666666666666666,0.3333333333333333,0.16666666666666666
+source_candidate_relation,coverage_to_limit,E0_C0_A0_R1,E0_C0_A0_R1,3,0.0,0.3333333333333333,0.6666666666666666,0.2333333333333333
+source_candidate_relation,coverage_to_limit,E0_C0_A1_R0,Adjacency only,3,0.3333333333333333,0.6666666666666666,1.0,0.31666666666666665
+source_candidate_relation,coverage_to_limit,E0_C0_A1_R1,Structure only,3,0.3333333333333333,0.6666666666666666,1.0,0.31666666666666665
+source_candidate_relation,coverage_to_limit,E0_C1_A0_R0,E0_C1_A0_R0,3,0.0,0.16666666666666666,0.3333333333333333,0.16666666666666666
+source_candidate_relation,coverage_to_limit,E0_C1_A0_R1,E0_C1_A0_R1,3,0.0,0.16666666666666666,0.3333333333333333,0.16666666666666666
+source_candidate_relation,coverage_to_limit,E0_C1_A1_R0,Concept + adjacency (no expansion),3,0.3333333333333333,0.5,0.6666666666666666,0.25
+source_candidate_relation,coverage_to_limit,E0_C1_A1_R1,E0_C1_A1_R1,3,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.16666666666666666
+source_candidate_relation,coverage_to_limit,E1_C0_A0_R0,E1_C0_A0_R0,3,0.0,0.16666666666666666,0.3333333333333333,0.16666666666666666
+source_candidate_relation,coverage_to_limit,E1_C0_A0_R1,E1_C0_A0_R1,3,0.0,0.3333333333333333,0.6666666666666666,0.2333333333333333
+source_candidate_relation,coverage_to_limit,E1_C0_A1_R0,E1_C0_A1_R0,3,0.3333333333333333,0.6666666666666666,1.0,0.31666666666666665
+source_candidate_relation,coverage_to_limit,E1_C0_A1_R1,E1_C0_A1_R1,3,0.3333333333333333,0.5,0.6666666666666666,0.25
+source_candidate_relation,coverage_to_limit,E1_C1_A0_R0,E1_C1_A0_R0,3,0.0,0.16666666666666666,0.3333333333333333,0.16666666666666666
+source_candidate_relation,coverage_to_limit,E1_C1_A0_R1,E1_C1_A0_R1,3,0.0,0.16666666666666666,0.3333333333333333,0.16666666666666666
+source_candidate_relation,coverage_to_limit,E1_C1_A1_R0,E1_C1_A1_R0,3,0.3333333333333333,0.5,0.6666666666666666,0.25
+source_candidate_relation,coverage_to_limit,E1_C1_A1_R1,Full-IKO-V2,3,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.16666666666666666
+source_candidate_relation,deductible_to_exception,E0_C0_A0_R0,Hybrid-RRF,1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E0_C0_A0_R1,E0_C0_A0_R1,1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E0_C0_A1_R0,Adjacency only,1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E0_C0_A1_R1,Structure only,1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E0_C1_A0_R0,E0_C1_A0_R0,1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E0_C1_A0_R1,E0_C1_A0_R1,1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E0_C1_A1_R0,Concept + adjacency (no expansion),1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E0_C1_A1_R1,E0_C1_A1_R1,1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E1_C0_A0_R0,E1_C0_A0_R0,1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E1_C0_A0_R1,E1_C0_A0_R1,1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E1_C0_A1_R0,E1_C0_A1_R0,1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E1_C0_A1_R1,E1_C0_A1_R1,1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E1_C1_A0_R0,E1_C1_A0_R0,1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E1_C1_A0_R1,E1_C1_A0_R1,1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E1_C1_A1_R0,E1_C1_A1_R0,1,1.0,1.0,1.0,0.5
+source_candidate_relation,deductible_to_exception,E1_C1_A1_R1,Full-IKO-V2,1,1.0,1.0,1.0,0.5
+source_candidate_relation,exclusion_to_exception,E0_C0_A0_R0,Hybrid-RRF,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E0_C0_A0_R1,E0_C0_A0_R1,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E0_C0_A1_R0,Adjacency only,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E0_C0_A1_R1,Structure only,3,0.6666666666666666,0.8333333333333334,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E0_C1_A0_R0,E0_C1_A0_R0,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E0_C1_A0_R1,E0_C1_A0_R1,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E0_C1_A1_R0,Concept + adjacency (no expansion),3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E0_C1_A1_R1,E0_C1_A1_R1,3,0.6666666666666666,0.8333333333333334,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E1_C0_A0_R0,E1_C0_A0_R0,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E1_C0_A0_R1,E1_C0_A0_R1,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E1_C0_A1_R0,E1_C0_A1_R0,3,0.6666666666666666,0.8333333333333334,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E1_C0_A1_R1,E1_C0_A1_R1,3,0.6666666666666666,0.8333333333333334,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E1_C1_A0_R0,E1_C1_A0_R0,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E1_C1_A0_R1,E1_C1_A0_R1,3,1.0,1.0,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E1_C1_A1_R0,E1_C1_A1_R0,3,0.6666666666666666,0.8333333333333334,1.0,0.8333333333333334
+source_candidate_relation,exclusion_to_exception,E1_C1_A1_R1,Full-IKO-V2,3,0.6666666666666666,0.8333333333333334,1.0,0.8333333333333334
+source_candidate_relation,loss_obligation_to_condition,E0_C0_A0_R0,Hybrid-RRF,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E0_C0_A0_R1,E0_C0_A0_R1,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E0_C0_A1_R0,Adjacency only,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E0_C0_A1_R1,Structure only,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E0_C1_A0_R0,E0_C1_A0_R0,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E0_C1_A0_R1,E0_C1_A0_R1,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E0_C1_A1_R0,Concept + adjacency (no expansion),1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E0_C1_A1_R1,E0_C1_A1_R1,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E1_C0_A0_R0,E1_C0_A0_R0,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E1_C0_A0_R1,E1_C0_A0_R1,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E1_C0_A1_R0,E1_C0_A1_R0,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E1_C0_A1_R1,E1_C0_A1_R1,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E1_C1_A0_R0,E1_C1_A0_R0,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E1_C1_A0_R1,E1_C1_A0_R1,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E1_C1_A1_R0,E1_C1_A1_R0,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_condition,E1_C1_A1_R1,Full-IKO-V2,1,1.0,1.0,1.0,1.0
+source_candidate_relation,loss_obligation_to_coverage,E0_C0_A0_R0,Hybrid-RRF,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E0_C0_A0_R1,E0_C0_A0_R1,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E0_C0_A1_R0,Adjacency only,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E0_C0_A1_R1,Structure only,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E0_C1_A0_R0,E0_C1_A0_R0,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E0_C1_A0_R1,E0_C1_A0_R1,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E0_C1_A1_R0,Concept + adjacency (no expansion),2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E0_C1_A1_R1,E0_C1_A1_R1,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E1_C0_A0_R0,E1_C0_A0_R0,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E1_C0_A0_R1,E1_C0_A0_R1,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E1_C0_A1_R0,E1_C0_A1_R0,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E1_C0_A1_R1,E1_C0_A1_R1,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E1_C1_A0_R0,E1_C1_A0_R0,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E1_C1_A0_R1,E1_C1_A0_R1,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E1_C1_A1_R0,E1_C1_A1_R0,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_obligation_to_coverage,E1_C1_A1_R1,Full-IKO-V2,2,0.5,0.5,0.5,0.25
+source_candidate_relation,loss_settlement_to_deductible,E0_C0_A0_R0,Hybrid-RRF,2,0.0,0.5,1.0,0.625
+source_candidate_relation,loss_settlement_to_deductible,E0_C0_A0_R1,E0_C0_A0_R1,2,0.0,0.5,1.0,0.625
+source_candidate_relation,loss_settlement_to_deductible,E0_C0_A1_R0,Adjacency only,2,0.5,0.5,0.5,0.5
+source_candidate_relation,loss_settlement_to_deductible,E0_C0_A1_R1,Structure only,2,0.0,0.25,0.5,0.5
+source_candidate_relation,loss_settlement_to_deductible,E0_C1_A0_R0,E0_C1_A0_R0,2,0.5,0.75,1.0,0.625
+source_candidate_relation,loss_settlement_to_deductible,E0_C1_A0_R1,E0_C1_A0_R1,2,0.5,0.75,1.0,0.625
+source_candidate_relation,loss_settlement_to_deductible,E0_C1_A1_R0,Concept + adjacency (no expansion),2,0.5,0.75,1.0,0.625
+source_candidate_relation,loss_settlement_to_deductible,E0_C1_A1_R1,E0_C1_A1_R1,2,0.5,0.75,1.0,0.625
+source_candidate_relation,loss_settlement_to_deductible,E1_C0_A0_R0,E1_C0_A0_R0,2,0.0,0.5,1.0,0.625
+source_candidate_relation,loss_settlement_to_deductible,E1_C0_A0_R1,E1_C0_A0_R1,2,0.0,0.5,1.0,0.625
+source_candidate_relation,loss_settlement_to_deductible,E1_C0_A1_R0,E1_C0_A1_R0,2,0.5,0.5,0.5,0.5
+source_candidate_relation,loss_settlement_to_deductible,E1_C0_A1_R1,E1_C0_A1_R1,2,0.0,0.25,0.5,0.5
+source_candidate_relation,loss_settlement_to_deductible,E1_C1_A0_R0,E1_C1_A0_R0,2,0.5,0.75,1.0,0.625
+source_candidate_relation,loss_settlement_to_deductible,E1_C1_A0_R1,E1_C1_A0_R1,2,0.5,0.75,1.0,0.625
+source_candidate_relation,loss_settlement_to_deductible,E1_C1_A1_R0,E1_C1_A1_R0,2,0.5,0.75,1.0,0.625
+source_candidate_relation,loss_settlement_to_deductible,E1_C1_A1_R1,Full-IKO-V2,2,0.5,0.75,1.0,0.625
+source_candidate_relation,loss_settlement_to_limit,E0_C0_A0_R0,Hybrid-RRF,3,0.0,0.4166666666666667,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E0_C0_A0_R1,E0_C0_A0_R1,3,0.0,0.3333333333333333,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E0_C0_A1_R0,Adjacency only,3,0.0,0.5,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E0_C0_A1_R1,Structure only,3,0.0,0.5,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E0_C1_A0_R0,E0_C1_A0_R0,3,0.0,0.4166666666666667,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E0_C1_A0_R1,E0_C1_A0_R1,3,0.0,0.3333333333333333,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E0_C1_A1_R0,Concept + adjacency (no expansion),3,0.0,0.5,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E0_C1_A1_R1,E0_C1_A1_R1,3,0.0,0.5,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E1_C0_A0_R0,E1_C0_A0_R0,3,0.0,0.4166666666666667,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E1_C0_A0_R1,E1_C0_A0_R1,3,0.0,0.3333333333333333,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E1_C0_A1_R0,E1_C0_A1_R0,3,0.0,0.5,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E1_C0_A1_R1,E1_C0_A1_R1,3,0.0,0.5,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E1_C1_A0_R0,E1_C1_A0_R0,3,0.0,0.4166666666666667,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E1_C1_A0_R1,E1_C1_A0_R1,3,0.0,0.3333333333333333,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E1_C1_A1_R0,E1_C1_A1_R0,3,0.0,0.5,1.0,0.7777777777777777
+source_candidate_relation,loss_settlement_to_limit,E1_C1_A1_R1,Full-IKO-V2,3,0.0,0.5,1.0,0.7777777777777777

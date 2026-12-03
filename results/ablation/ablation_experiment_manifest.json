@@ -1,0 +1,35 @@
+{
+  "experiment": "Post-hoc IKO component ablation",
+  "created_utc": "2026-10-20T20:19:21.872171+00:00",
+  "corpus": "Three FEMA SFIP forms",
+  "corpus_chunks": 880,
+  "development_questions": 24,
+  "heldout_questions": 24,
+  "top_k": 10,
+  "candidate_k": 50,
+  "rrf_constant": 60,
+  "evaluation_k": 5,
+  "ontology_branch_weight": 0.2,
+  "configurations": {
+    "ontology_only": {
+      "use_concept_dependencies": true,
+      "use_structural_links": false
+    },
+    "structure_only": {
+      "use_concept_dependencies": false,
+      "use_structural_links": true
+    },
+    "full_iko": {
+      "use_concept_dependencies": true,
+      "use_structural_links": true
+    }
+  },
+  "full_iko_equivalence": {
+    "development": "24/24 identical rankings",
+    "heldout": "24/24 identical rankings"
+  },
+  "bootstrap_resamples": 20000,
+  "bootstrap_seed": 42,
+  "analysis_type": "post-hoc exploratory",
+  "annotation_status": "provisional"
+}

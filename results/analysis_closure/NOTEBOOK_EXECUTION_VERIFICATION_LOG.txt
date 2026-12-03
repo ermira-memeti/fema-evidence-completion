@@ -1,0 +1,71 @@
+QUESTION EVIDENCE PROFILE:
+n=24; size: {2: 19, 3: 2, 4: 2, 5: 1}
+locality: {'same-page': 23, 'cross-page': 1}
+adjacent gold pair: 17
+BEST & BENCHMARK:
+                      method_label  complete_at5  ecs_at5
+                        Hybrid-RRF      0.458333 0.646528
+                    Adjacency only      0.625000 0.762500
+Concept + adjacency (no expansion)      0.625000 0.754167
+                       Full-IKO-V2      0.583333 0.712500
+PAIRED:
+  treatment     control treatment_label control_label  questions  mean_ecs_delta  ecs_ci_2_5  ecs_ci_97_5  ecs_improved  ecs_declined  ecs_tied  ecs_exact_sign_p_unadjusted  mean_complete_delta  complete_ci_2_5  complete_ci_97_5  complete_gained_questions  complete_lost_questions  complete_tied_questions  complete_exact_mcnemar_p_unadjusted  holm_adjusted_sign_p_15_baseline_comparisons
+E0_C0_A1_R0 E0_C0_A0_R0  Adjacency only    Hybrid-RRF         24        0.115972    0.018750     0.212517             8             1        15                     0.039062             0.166667         0.041667          0.333333                          4                        0                       20                                0.125                                      0.546875
+E1_C1_A1_R1 E0_C0_A0_R0     Full-IKO-V2    Hybrid-RRF         24        0.065972   -0.020833     0.152778             5             1        18                     0.218750             0.125000        -0.041667          0.291667                          4                        1                       19                                0.375                                      1.000000
+E0_C0_A1_R0 E1_C1_A1_R1  Adjacency only   Full-IKO-V2         24        0.050000   -0.075000     0.154167             5             1        18                     0.218750             0.041667        -0.083333          0.166667                          2                        1                       21                                1.000                                           NaN
+STRATA (three main configurations):
+         stratum_type stratum_value   method_label  questions  complete_at5  ecs_at5
+evidence_size_stratum      2 chunks     Hybrid-RRF         19      0.526316 0.657895
+evidence_size_stratum      2 chunks Adjacency only         19      0.684211 0.763158
+evidence_size_stratum      2 chunks    Full-IKO-V2         19      0.631579 0.710526
+evidence_size_stratum    3-5 chunks     Hybrid-RRF          5      0.200000 0.603333
+evidence_size_stratum    3-5 chunks Adjacency only          5      0.400000 0.760000
+evidence_size_stratum    3-5 chunks    Full-IKO-V2          5      0.400000 0.720000
+     locality_stratum    cross-page     Hybrid-RRF          1      0.000000 0.250000
+     locality_stratum    cross-page Adjacency only          1      0.000000 0.500000
+     locality_stratum    cross-page    Full-IKO-V2          1      0.000000 0.500000
+     locality_stratum     same-page     Hybrid-RRF         23      0.478261 0.663768
+     locality_stratum     same-page Adjacency only         23      0.652174 0.773913
+     locality_stratum     same-page    Full-IKO-V2         23      0.608696 0.721739
+Annotation scenario:
+            scenario   method_label  complete_at5  ecs_at5  ecs_minus_baseline
+     Stage6_original     Hybrid-RRF      0.458333 0.646528            0.000000
+     Stage6_original Adjacency only      0.625000 0.762500            0.115972
+     Stage6_original    Full-IKO-V2      0.583333 0.712500            0.065972
+Scenario_A_additions     Hybrid-RRF      0.458333 0.660417            0.000000
+Scenario_A_additions Adjacency only      0.625000 0.769444            0.109028
+Scenario_A_additions    Full-IKO-V2      0.583333 0.726389            0.065972
+ Scenario_B_revision     Hybrid-RRF      0.458333 0.667361            0.000000
+ Scenario_B_revision Adjacency only      0.666667 0.783333            0.115972
+ Scenario_B_revision    Full-IKO-V2      0.583333 0.733333            0.065972
+Duplicate sensitivity:
+               repeated_text_top5  delta_ecs  delta_complete
+configuration                                               
+E0_C0_A0_R0                     0        0.0             0.0
+E0_C0_A1_R0                     1        0.0             0.0
+E1_C1_A1_R1                     1        0.0             0.0
+BENCHMARK SHIFT:
+      split  questions  single_passage_questions  multi_passage_questions  same_page_required_sets  cross_page_required_sets  annotated_evidence_rows  distinct_gold_chunks_by_question
+development         24                        17                        7                       23                         1                       39                                34
+    heldout         24                         0                       24                       23                         1                       57                                57
+DEV SINGLE/MULTI MAIN:
+configuration evidence_complexity  n  complete_at5  ecs_at5
+  E0_C0_A0_R0         multi-chunk  7      0.571429 0.785714
+  E0_C0_A0_R0        single-chunk 17      0.882353 0.882353
+  E0_C0_A1_R0         multi-chunk  7      0.714286 0.833333
+  E0_C0_A1_R0        single-chunk 17      0.764706 0.764706
+  E1_C1_A1_R1         multi-chunk  7      0.714286 0.845238
+  E1_C1_A1_R1        single-chunk 17      0.764706 0.764706
+ORIGINAL FOUR:
+          method  questions  hit_at5  mrr_at5  complete_at5  ecs_at5
+     Full-IKO-V2         24 0.833333 0.642361      0.583333 0.712500
+      Hybrid-RRF         24 0.833333 0.642361      0.458333 0.646528
+Selective-IKO-V2         24 0.833333 0.642361      0.500000 0.667361
+      Sparse-IKO         24 0.875000 0.634722      0.541667 0.702083
+Outputs: /mnt/data/fema_final_analysis_workspace/02_FEMA_REFACTORED/results/analysis_closure
+Workbook /mnt/data/fema_final_analysis_workspace/02_FEMA_REFACTORED/results/analysis_closure/FEMA_Analysis_Closure_Editable.xlsx 109147
+Validated workbook with sheets: ['ReadMe', 'QuestionMetrics', 'Results', 'EvidenceProfile', 'Strata', 'TopK', 'PairedStats', 'Sensitivity', 'Interventions', 'DuplicateCheck', 'DevHeldout', 'OriginalFour', 'OriginalStrata', 'DevelopmentProfile', 'DevByComplexity', 'Composition']
+All charts saved: 11
+Report 19910 bytes; expert record 1667
+PASS: all notebook cells executed with archive inputs.
+Code cells executed: 10

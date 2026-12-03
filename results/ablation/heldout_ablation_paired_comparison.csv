@@ -1,0 +1,4 @@
+Method,Improved,Declined,Tied,Mean_ECS_Difference
+ontology_only,1,0,23,0.020833333333333332
+structure_only,7,2,15,0.07430555555555556
+full_iko,5,1,18,0.06597222222222222

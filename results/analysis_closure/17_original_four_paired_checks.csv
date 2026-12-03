@@ -1,0 +1,4 @@
+treatment,control,questions,mean_ecs_delta,improved,declined,ties,exact_sign_p,bootstrap_ci_2_5,bootstrap_ci_97_5
+Sparse-IKO,Hybrid-RRF,24,0.05555555555555556,3,0,21,0.25,0.0,0.11805555555555557
+Full-IKO-V2,Hybrid-RRF,24,0.06597222222222222,5,1,18,0.21875,-0.017447916666666584,0.1527777777777778
+Selective-IKO-V2,Hybrid-RRF,24,0.020833333333333332,1,0,23,1.0,0.0,0.0625

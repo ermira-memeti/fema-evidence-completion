@@ -1,0 +1,385 @@
+configuration,question_id,policy_code,baseline_top5_changed,promoted_count,displaced_count,promoted_required_count,displaced_required_count,net_required_chunks,promoted_chunk_ids,displaced_chunk_ids,promoted_required_chunks,displaced_required_chunks,locality_stratum,required_distinct_chunks
+E0_C0_A0_R0,HO-DW-Q-MC-01,DW,False,0,0,0,0,0,,,,,same-page,3
+E0_C0_A0_R0,HO-DW-Q-MC-02,DW,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-DW-Q-MC-03,DW,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-DW-Q-MC-04,DW,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-DW-Q-MC-05,DW,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-DW-Q-MC-06,DW,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-DW-Q-MC-07,DW,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-DW-Q-MC-08,DW,False,0,0,0,0,0,,,,,cross-page,4
+E0_C0_A0_R0,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-GP-Q-MC-02,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-GP-Q-MC-03,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-GP-Q-MC-04,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-GP-Q-MC-05,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-GP-Q-MC-06,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-GP-Q-MC-07,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-GP-Q-MC-08,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-RCBAP-Q-MC-01,RCBAP,False,0,0,0,0,0,,,,,same-page,3
+E0_C0_A0_R0,HO-RCBAP-Q-MC-02,RCBAP,False,0,0,0,0,0,,,,,same-page,5
+E0_C0_A0_R0,HO-RCBAP-Q-MC-03,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-RCBAP-Q-MC-04,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-RCBAP-Q-MC-05,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-RCBAP-Q-MC-06,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-RCBAP-Q-MC-07,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R0,HO-RCBAP-Q-MC-08,RCBAP,False,0,0,0,0,0,,,,,same-page,4
+E0_C0_A0_R1,HO-DW-Q-MC-01,DW,False,0,0,0,0,0,,,,,same-page,3
+E0_C0_A0_R1,HO-DW-Q-MC-02,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E0_C0_A0_R1,HO-DW-Q-MC-03,DW,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R1,HO-DW-Q-MC-04,DW,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R1,HO-DW-Q-MC-05,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p1::c001,,,same-page,2
+E0_C0_A0_R1,HO-DW-Q-MC-06,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c004,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c003 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c003,,,same-page,2
+E0_C0_A0_R1,HO-DW-Q-MC-07,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c010 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p5::c006,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E0_C0_A0_R1,HO-DW-Q-MC-08,DW,False,0,0,0,0,0,,,,,cross-page,4
+E0_C0_A0_R1,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R1,HO-GP-Q-MC-02,GP,True,2,2,0,1,-1,F-123_GeneralProperty_SFIP_102015.pdf::p10::c009 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c010,F-123_GeneralProperty_SFIP_102015.pdf::p3::c002 | F-123_GeneralProperty_SFIP_102015.pdf::p6::c001,,F-123_GeneralProperty_SFIP_102015.pdf::p6::c001,same-page,2
+E0_C0_A0_R1,HO-GP-Q-MC-03,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p8::c006,F-123_GeneralProperty_SFIP_102015.pdf::p4::c011,,,same-page,2
+E0_C0_A0_R1,HO-GP-Q-MC-04,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p14::c001 | F-123_GeneralProperty_SFIP_102015.pdf::p9::c001,F-123_GeneralProperty_SFIP_102015.pdf::p3::c003 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c011,,,same-page,2
+E0_C0_A0_R1,HO-GP-Q-MC-05,GP,True,1,1,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c005,F-123_GeneralProperty_SFIP_102015.pdf::p24::c008,F-123_GeneralProperty_SFIP_102015.pdf::p9::c005,,same-page,2
+E0_C0_A0_R1,HO-GP-Q-MC-06,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R1,HO-GP-Q-MC-07,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p17::c002,F-123_GeneralProperty_SFIP_102015.pdf::p14::c004,,,same-page,2
+E0_C0_A0_R1,HO-GP-Q-MC-08,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R1,HO-RCBAP-Q-MC-01,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c013,FEMA_RCBAP_SFIP_2021.pdf::p17::c003,,,same-page,3
+E0_C0_A0_R1,HO-RCBAP-Q-MC-02,RCBAP,False,0,0,0,0,0,,,,,same-page,5
+E0_C0_A0_R1,HO-RCBAP-Q-MC-03,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p7::c004,FEMA_RCBAP_SFIP_2021.pdf::p3::c012,,,same-page,2
+E0_C0_A0_R1,HO-RCBAP-Q-MC-04,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p26::c008 | FEMA_RCBAP_SFIP_2021.pdf::p27::c003,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p4::c027,,,same-page,2
+E0_C0_A0_R1,HO-RCBAP-Q-MC-05,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p12::c001 | FEMA_RCBAP_SFIP_2021.pdf::p21::c009,FEMA_RCBAP_SFIP_2021.pdf::p21::c006 | FEMA_RCBAP_SFIP_2021.pdf::p23::c007,,,same-page,2
+E0_C0_A0_R1,HO-RCBAP-Q-MC-06,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p5::c015,FEMA_RCBAP_SFIP_2021.pdf::p22::c007,,,same-page,2
+E0_C0_A0_R1,HO-RCBAP-Q-MC-07,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A0_R1,HO-RCBAP-Q-MC-08,RCBAP,True,1,1,0,1,-1,FEMA_RCBAP_SFIP_2021.pdf::p21::c016,FEMA_RCBAP_SFIP_2021.pdf::p27::c002,,FEMA_RCBAP_SFIP_2021.pdf::p27::c002,same-page,4
+E0_C0_A1_R0,HO-DW-Q-MC-01,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c006 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,,same-page,3
+E0_C0_A1_R0,HO-DW-Q-MC-02,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c006 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E0_C0_A1_R0,HO-DW-Q-MC-03,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,,same-page,2
+E0_C0_A1_R0,HO-DW-Q-MC-04,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c007 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p3::c012 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p4::c022,,,same-page,2
+E0_C0_A1_R0,HO-DW-Q-MC-05,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c009 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p1::c001 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p5::c006,,,same-page,2
+E0_C0_A1_R0,HO-DW-Q-MC-06,DW,True,1,1,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c001,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c003,GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c001,,same-page,2
+E0_C0_A1_R0,HO-DW-Q-MC-07,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p9::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E0_C0_A1_R0,HO-DW-Q-MC-08,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,GOVPUB-HS5_100-PURL-gpo74869.pdf::p22::c015 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c003,GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,,cross-page,4
+E0_C0_A1_R0,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A1_R0,HO-GP-Q-MC-02,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p22::c016,F-123_GeneralProperty_SFIP_102015.pdf::p3::c002,,,same-page,2
+E0_C0_A1_R0,HO-GP-Q-MC-03,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p7::c001 | F-123_GeneralProperty_SFIP_102015.pdf::p7::c003,F-123_GeneralProperty_SFIP_102015.pdf::p14::c001 | F-123_GeneralProperty_SFIP_102015.pdf::p4::c011,,,same-page,2
+E0_C0_A1_R0,HO-GP-Q-MC-04,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p8::c005 | F-123_GeneralProperty_SFIP_102015.pdf::p8::c007,F-123_GeneralProperty_SFIP_102015.pdf::p3::c003 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c011,,,same-page,2
+E0_C0_A1_R0,HO-GP-Q-MC-05,GP,True,2,2,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c002 | F-123_GeneralProperty_SFIP_102015.pdf::p9::c003,F-123_GeneralProperty_SFIP_102015.pdf::p10::c006 | F-123_GeneralProperty_SFIP_102015.pdf::p24::c008,F-123_GeneralProperty_SFIP_102015.pdf::p9::c002,,same-page,2
+E0_C0_A1_R0,HO-GP-Q-MC-06,GP,True,1,1,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,F-123_GeneralProperty_SFIP_102015.pdf::p7::c005,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,,same-page,2
+E0_C0_A1_R0,HO-GP-Q-MC-07,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p17::c002,F-123_GeneralProperty_SFIP_102015.pdf::p14::c004,,,same-page,2
+E0_C0_A1_R0,HO-GP-Q-MC-08,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p11::c004,F-123_GeneralProperty_SFIP_102015.pdf::p10::c003,,,same-page,2
+E0_C0_A1_R0,HO-RCBAP-Q-MC-01,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c013,FEMA_RCBAP_SFIP_2021.pdf::p17::c003,,,same-page,3
+E0_C0_A1_R0,HO-RCBAP-Q-MC-02,RCBAP,True,2,2,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p3::c010 | FEMA_RCBAP_SFIP_2021.pdf::p3::c011,FEMA_RCBAP_SFIP_2021.pdf::p15::c007 | FEMA_RCBAP_SFIP_2021.pdf::p9::c001,FEMA_RCBAP_SFIP_2021.pdf::p3::c011,,same-page,5
+E0_C0_A1_R0,HO-RCBAP-Q-MC-03,RCBAP,True,2,2,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p27::c004 | FEMA_RCBAP_SFIP_2021.pdf::p7::c007,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p8::c008,FEMA_RCBAP_SFIP_2021.pdf::p7::c007,,same-page,2
+E0_C0_A1_R0,HO-RCBAP-Q-MC-04,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p11::c002 | FEMA_RCBAP_SFIP_2021.pdf::p11::c003,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p4::c027,,,same-page,2
+E0_C0_A1_R0,HO-RCBAP-Q-MC-05,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p13::c002 | FEMA_RCBAP_SFIP_2021.pdf::p13::c003,FEMA_RCBAP_SFIP_2021.pdf::p21::c006 | FEMA_RCBAP_SFIP_2021.pdf::p23::c007,,,same-page,2
+E0_C0_A1_R0,HO-RCBAP-Q-MC-06,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p22::c001 | FEMA_RCBAP_SFIP_2021.pdf::p22::c002,FEMA_RCBAP_SFIP_2021.pdf::p22::c007 | FEMA_RCBAP_SFIP_2021.pdf::p8::c016,,,same-page,2
+E0_C0_A1_R0,HO-RCBAP-Q-MC-07,RCBAP,True,2,2,0,1,-1,FEMA_RCBAP_SFIP_2021.pdf::p15::c015 | FEMA_RCBAP_SFIP_2021.pdf::p3::c012,FEMA_RCBAP_SFIP_2021.pdf::p11::c002 | FEMA_RCBAP_SFIP_2021.pdf::p26::c007,,FEMA_RCBAP_SFIP_2021.pdf::p26::c007,same-page,2
+E0_C0_A1_R0,HO-RCBAP-Q-MC-08,RCBAP,False,0,0,0,0,0,,,,,same-page,4
+E0_C0_A1_R1,HO-DW-Q-MC-01,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c006 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,,same-page,3
+E0_C0_A1_R1,HO-DW-Q-MC-02,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c007 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p9::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E0_C0_A1_R1,HO-DW-Q-MC-03,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,,same-page,2
+E0_C0_A1_R1,HO-DW-Q-MC-04,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c007 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p3::c012 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p4::c022,,,same-page,2
+E0_C0_A1_R1,HO-DW-Q-MC-05,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c009,GOVPUB-HS5_100-PURL-gpo74869.pdf::p1::c001,,,same-page,2
+E0_C0_A1_R1,HO-DW-Q-MC-06,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c004,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c003 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c003,,,same-page,2
+E0_C0_A1_R1,HO-DW-Q-MC-07,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p9::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E0_C0_A1_R1,HO-DW-Q-MC-08,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,GOVPUB-HS5_100-PURL-gpo74869.pdf::p22::c015 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c003,GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,,cross-page,4
+E0_C0_A1_R1,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C0_A1_R1,HO-GP-Q-MC-02,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,F-123_GeneralProperty_SFIP_102015.pdf::p3::c002,,,same-page,2
+E0_C0_A1_R1,HO-GP-Q-MC-03,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p7::c003,F-123_GeneralProperty_SFIP_102015.pdf::p4::c011,,,same-page,2
+E0_C0_A1_R1,HO-GP-Q-MC-04,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p8::c005 | F-123_GeneralProperty_SFIP_102015.pdf::p8::c007,F-123_GeneralProperty_SFIP_102015.pdf::p3::c003 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c011,,,same-page,2
+E0_C0_A1_R1,HO-GP-Q-MC-05,GP,True,2,2,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c002 | F-123_GeneralProperty_SFIP_102015.pdf::p9::c003,F-123_GeneralProperty_SFIP_102015.pdf::p10::c006 | F-123_GeneralProperty_SFIP_102015.pdf::p24::c008,F-123_GeneralProperty_SFIP_102015.pdf::p9::c002,,same-page,2
+E0_C0_A1_R1,HO-GP-Q-MC-06,GP,True,1,1,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,F-123_GeneralProperty_SFIP_102015.pdf::p7::c005,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,,same-page,2
+E0_C0_A1_R1,HO-GP-Q-MC-07,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p17::c002,F-123_GeneralProperty_SFIP_102015.pdf::p14::c004,,,same-page,2
+E0_C0_A1_R1,HO-GP-Q-MC-08,GP,True,1,1,0,1,-1,F-123_GeneralProperty_SFIP_102015.pdf::p10::c004,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,same-page,2
+E0_C0_A1_R1,HO-RCBAP-Q-MC-01,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c013,FEMA_RCBAP_SFIP_2021.pdf::p17::c003,,,same-page,3
+E0_C0_A1_R1,HO-RCBAP-Q-MC-02,RCBAP,True,2,2,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p3::c011 | FEMA_RCBAP_SFIP_2021.pdf::p8::c015,FEMA_RCBAP_SFIP_2021.pdf::p15::c007 | FEMA_RCBAP_SFIP_2021.pdf::p9::c001,FEMA_RCBAP_SFIP_2021.pdf::p3::c011,,same-page,5
+E0_C0_A1_R1,HO-RCBAP-Q-MC-03,RCBAP,True,2,2,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p27::c004 | FEMA_RCBAP_SFIP_2021.pdf::p7::c007,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p8::c008,FEMA_RCBAP_SFIP_2021.pdf::p7::c007,,same-page,2
+E0_C0_A1_R1,HO-RCBAP-Q-MC-04,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p11::c002 | FEMA_RCBAP_SFIP_2021.pdf::p11::c003,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p4::c027,,,same-page,2
+E0_C0_A1_R1,HO-RCBAP-Q-MC-05,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p13::c002 | FEMA_RCBAP_SFIP_2021.pdf::p13::c003,FEMA_RCBAP_SFIP_2021.pdf::p21::c006 | FEMA_RCBAP_SFIP_2021.pdf::p23::c007,,,same-page,2
+E0_C0_A1_R1,HO-RCBAP-Q-MC-06,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p9::c007,FEMA_RCBAP_SFIP_2021.pdf::p22::c007,,,same-page,2
+E0_C0_A1_R1,HO-RCBAP-Q-MC-07,RCBAP,True,2,2,0,1,-1,FEMA_RCBAP_SFIP_2021.pdf::p15::c015 | FEMA_RCBAP_SFIP_2021.pdf::p3::c012,FEMA_RCBAP_SFIP_2021.pdf::p11::c002 | FEMA_RCBAP_SFIP_2021.pdf::p26::c007,,FEMA_RCBAP_SFIP_2021.pdf::p26::c007,same-page,2
+E0_C0_A1_R1,HO-RCBAP-Q-MC-08,RCBAP,False,0,0,0,0,0,,,,,same-page,4
+E0_C1_A0_R0,HO-DW-Q-MC-01,DW,False,0,0,0,0,0,,,,,same-page,3
+E0_C1_A0_R0,HO-DW-Q-MC-02,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E0_C1_A0_R0,HO-DW-Q-MC-03,DW,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A0_R0,HO-DW-Q-MC-04,DW,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A0_R0,HO-DW-Q-MC-05,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p1::c001,,,same-page,2
+E0_C1_A0_R0,HO-DW-Q-MC-06,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c006 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p3::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c003 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c003,,,same-page,2
+E0_C1_A0_R0,HO-DW-Q-MC-07,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008,,,same-page,2
+E0_C1_A0_R0,HO-DW-Q-MC-08,DW,False,0,0,0,0,0,,,,,cross-page,4
+E0_C1_A0_R0,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A0_R0,HO-GP-Q-MC-02,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A0_R0,HO-GP-Q-MC-03,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A0_R0,HO-GP-Q-MC-04,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A0_R0,HO-GP-Q-MC-05,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p10::c009 | F-123_GeneralProperty_SFIP_102015.pdf::p3::c002,F-123_GeneralProperty_SFIP_102015.pdf::p10::c006 | F-123_GeneralProperty_SFIP_102015.pdf::p24::c008,,,same-page,2
+E0_C1_A0_R0,HO-GP-Q-MC-06,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p15::c002 | F-123_GeneralProperty_SFIP_102015.pdf::p17::c001,F-123_GeneralProperty_SFIP_102015.pdf::p7::c005 | F-123_GeneralProperty_SFIP_102015.pdf::p9::c010,,,same-page,2
+E0_C1_A0_R0,HO-GP-Q-MC-07,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A0_R0,HO-GP-Q-MC-08,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A0_R0,HO-RCBAP-Q-MC-01,RCBAP,False,0,0,0,0,0,,,,,same-page,3
+E0_C1_A0_R0,HO-RCBAP-Q-MC-02,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p15::c012,FEMA_RCBAP_SFIP_2021.pdf::p9::c001,,,same-page,5
+E0_C1_A0_R0,HO-RCBAP-Q-MC-03,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p16::c002 | FEMA_RCBAP_SFIP_2021.pdf::p9::c007,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p8::c008,,,same-page,2
+E0_C1_A0_R0,HO-RCBAP-Q-MC-04,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A0_R0,HO-RCBAP-Q-MC-05,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A0_R0,HO-RCBAP-Q-MC-06,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p13::c009,FEMA_RCBAP_SFIP_2021.pdf::p22::c007,,,same-page,2
+E0_C1_A0_R0,HO-RCBAP-Q-MC-07,RCBAP,True,1,1,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,FEMA_RCBAP_SFIP_2021.pdf::p11::c002,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,,same-page,2
+E0_C1_A0_R0,HO-RCBAP-Q-MC-08,RCBAP,False,0,0,0,0,0,,,,,same-page,4
+E0_C1_A0_R1,HO-DW-Q-MC-01,DW,False,0,0,0,0,0,,,,,same-page,3
+E0_C1_A0_R1,HO-DW-Q-MC-02,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p12::c004,GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E0_C1_A0_R1,HO-DW-Q-MC-03,DW,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A0_R1,HO-DW-Q-MC-04,DW,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A0_R1,HO-DW-Q-MC-05,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c009,GOVPUB-HS5_100-PURL-gpo74869.pdf::p1::c001,,,same-page,2
+E0_C1_A0_R1,HO-DW-Q-MC-06,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c001,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c003 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c003,,,same-page,2
+E0_C1_A0_R1,HO-DW-Q-MC-07,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c010 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E0_C1_A0_R1,HO-DW-Q-MC-08,DW,False,0,0,0,0,0,,,,,cross-page,4
+E0_C1_A0_R1,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A0_R1,HO-GP-Q-MC-02,GP,True,2,2,0,1,-1,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c010,F-123_GeneralProperty_SFIP_102015.pdf::p3::c002 | F-123_GeneralProperty_SFIP_102015.pdf::p6::c001,,F-123_GeneralProperty_SFIP_102015.pdf::p6::c001,same-page,2
+E0_C1_A0_R1,HO-GP-Q-MC-03,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p8::c006,F-123_GeneralProperty_SFIP_102015.pdf::p4::c011,,,same-page,2
+E0_C1_A0_R1,HO-GP-Q-MC-04,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p14::c001 | F-123_GeneralProperty_SFIP_102015.pdf::p9::c001,F-123_GeneralProperty_SFIP_102015.pdf::p3::c003 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c011,,,same-page,2
+E0_C1_A0_R1,HO-GP-Q-MC-05,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p10::c009 | F-123_GeneralProperty_SFIP_102015.pdf::p14::c003,F-123_GeneralProperty_SFIP_102015.pdf::p10::c006 | F-123_GeneralProperty_SFIP_102015.pdf::p24::c008,,,same-page,2
+E0_C1_A0_R1,HO-GP-Q-MC-06,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p10::c009 | F-123_GeneralProperty_SFIP_102015.pdf::p8::c006,F-123_GeneralProperty_SFIP_102015.pdf::p7::c005 | F-123_GeneralProperty_SFIP_102015.pdf::p9::c010,,,same-page,2
+E0_C1_A0_R1,HO-GP-Q-MC-07,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p17::c002,F-123_GeneralProperty_SFIP_102015.pdf::p14::c004,,,same-page,2
+E0_C1_A0_R1,HO-GP-Q-MC-08,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A0_R1,HO-RCBAP-Q-MC-01,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c013,FEMA_RCBAP_SFIP_2021.pdf::p17::c003,,,same-page,3
+E0_C1_A0_R1,HO-RCBAP-Q-MC-02,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p15::c012,FEMA_RCBAP_SFIP_2021.pdf::p9::c001,,,same-page,5
+E0_C1_A0_R1,HO-RCBAP-Q-MC-03,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c016 | FEMA_RCBAP_SFIP_2021.pdf::p9::c007,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p8::c008,,,same-page,2
+E0_C1_A0_R1,HO-RCBAP-Q-MC-04,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p12::c001 | FEMA_RCBAP_SFIP_2021.pdf::p27::c003,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p4::c027,,,same-page,2
+E0_C1_A0_R1,HO-RCBAP-Q-MC-05,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p12::c001 | FEMA_RCBAP_SFIP_2021.pdf::p27::c001,FEMA_RCBAP_SFIP_2021.pdf::p21::c006 | FEMA_RCBAP_SFIP_2021.pdf::p23::c007,,,same-page,2
+E0_C1_A0_R1,HO-RCBAP-Q-MC-06,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p13::c002,FEMA_RCBAP_SFIP_2021.pdf::p22::c007,,,same-page,2
+E0_C1_A0_R1,HO-RCBAP-Q-MC-07,RCBAP,True,1,1,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,FEMA_RCBAP_SFIP_2021.pdf::p11::c002,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,,same-page,2
+E0_C1_A0_R1,HO-RCBAP-Q-MC-08,RCBAP,True,1,1,0,1,-1,FEMA_RCBAP_SFIP_2021.pdf::p21::c016,FEMA_RCBAP_SFIP_2021.pdf::p27::c002,,FEMA_RCBAP_SFIP_2021.pdf::p27::c002,same-page,4
+E0_C1_A1_R0,HO-DW-Q-MC-01,DW,True,1,1,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,,same-page,3
+E0_C1_A1_R0,HO-DW-Q-MC-02,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c006 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E0_C1_A1_R0,HO-DW-Q-MC-03,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,,same-page,2
+E0_C1_A1_R0,HO-DW-Q-MC-04,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c007 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p3::c012 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p4::c022,,,same-page,2
+E0_C1_A1_R0,HO-DW-Q-MC-05,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c009 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c005,GOVPUB-HS5_100-PURL-gpo74869.pdf::p1::c001 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p5::c006,,,same-page,2
+E0_C1_A1_R0,HO-DW-Q-MC-06,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c003,,,same-page,2
+E0_C1_A1_R0,HO-DW-Q-MC-07,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p9::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E0_C1_A1_R0,HO-DW-Q-MC-08,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,GOVPUB-HS5_100-PURL-gpo74869.pdf::p22::c015 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c003,GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,,cross-page,4
+E0_C1_A1_R0,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A1_R0,HO-GP-Q-MC-02,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,F-123_GeneralProperty_SFIP_102015.pdf::p3::c002,,,same-page,2
+E0_C1_A1_R0,HO-GP-Q-MC-03,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p14::c002,F-123_GeneralProperty_SFIP_102015.pdf::p4::c011,,,same-page,2
+E0_C1_A1_R0,HO-GP-Q-MC-04,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p8::c005 | F-123_GeneralProperty_SFIP_102015.pdf::p8::c007,F-123_GeneralProperty_SFIP_102015.pdf::p3::c003 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c011,,,same-page,2
+E0_C1_A1_R0,HO-GP-Q-MC-05,GP,True,2,2,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c002 | F-123_GeneralProperty_SFIP_102015.pdf::p9::c003,F-123_GeneralProperty_SFIP_102015.pdf::p10::c006 | F-123_GeneralProperty_SFIP_102015.pdf::p24::c008,F-123_GeneralProperty_SFIP_102015.pdf::p9::c002,,same-page,2
+E0_C1_A1_R0,HO-GP-Q-MC-06,GP,True,1,1,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,F-123_GeneralProperty_SFIP_102015.pdf::p7::c005,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,,same-page,2
+E0_C1_A1_R0,HO-GP-Q-MC-07,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A1_R0,HO-GP-Q-MC-08,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p11::c004,F-123_GeneralProperty_SFIP_102015.pdf::p10::c003,,,same-page,2
+E0_C1_A1_R0,HO-RCBAP-Q-MC-01,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c013,FEMA_RCBAP_SFIP_2021.pdf::p17::c003,,,same-page,3
+E0_C1_A1_R0,HO-RCBAP-Q-MC-02,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p15::c011 | FEMA_RCBAP_SFIP_2021.pdf::p15::c012,FEMA_RCBAP_SFIP_2021.pdf::p15::c007 | FEMA_RCBAP_SFIP_2021.pdf::p9::c001,,,same-page,5
+E0_C1_A1_R0,HO-RCBAP-Q-MC-03,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p9::c007 | FEMA_RCBAP_SFIP_2021.pdf::p9::c008,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p8::c008,,,same-page,2
+E0_C1_A1_R0,HO-RCBAP-Q-MC-04,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A1_R0,HO-RCBAP-Q-MC-05,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p13::c003 | FEMA_RCBAP_SFIP_2021.pdf::p19::c007,FEMA_RCBAP_SFIP_2021.pdf::p21::c006 | FEMA_RCBAP_SFIP_2021.pdf::p23::c007,,,same-page,2
+E0_C1_A1_R0,HO-RCBAP-Q-MC-06,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p9::c007,FEMA_RCBAP_SFIP_2021.pdf::p22::c007,,,same-page,2
+E0_C1_A1_R0,HO-RCBAP-Q-MC-07,RCBAP,True,1,1,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,FEMA_RCBAP_SFIP_2021.pdf::p11::c002,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,,same-page,2
+E0_C1_A1_R0,HO-RCBAP-Q-MC-08,RCBAP,False,0,0,0,0,0,,,,,same-page,4
+E0_C1_A1_R1,HO-DW-Q-MC-01,DW,True,1,1,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,,same-page,3
+E0_C1_A1_R1,HO-DW-Q-MC-02,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p12::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p9::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E0_C1_A1_R1,HO-DW-Q-MC-03,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,,same-page,2
+E0_C1_A1_R1,HO-DW-Q-MC-04,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c007 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p3::c012 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p4::c022,,,same-page,2
+E0_C1_A1_R1,HO-DW-Q-MC-05,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c009,GOVPUB-HS5_100-PURL-gpo74869.pdf::p1::c001,,,same-page,2
+E0_C1_A1_R1,HO-DW-Q-MC-06,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c004,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c003 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c003,,,same-page,2
+E0_C1_A1_R1,HO-DW-Q-MC-07,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p9::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008,,,same-page,2
+E0_C1_A1_R1,HO-DW-Q-MC-08,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,GOVPUB-HS5_100-PURL-gpo74869.pdf::p22::c015 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c003,GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,,cross-page,4
+E0_C1_A1_R1,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E0_C1_A1_R1,HO-GP-Q-MC-02,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,F-123_GeneralProperty_SFIP_102015.pdf::p3::c002,,,same-page,2
+E0_C1_A1_R1,HO-GP-Q-MC-03,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p14::c002,F-123_GeneralProperty_SFIP_102015.pdf::p4::c011,,,same-page,2
+E0_C1_A1_R1,HO-GP-Q-MC-04,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p8::c005 | F-123_GeneralProperty_SFIP_102015.pdf::p8::c007,F-123_GeneralProperty_SFIP_102015.pdf::p3::c003 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c011,,,same-page,2
+E0_C1_A1_R1,HO-GP-Q-MC-05,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p10::c009 | F-123_GeneralProperty_SFIP_102015.pdf::p14::c003,F-123_GeneralProperty_SFIP_102015.pdf::p10::c006 | F-123_GeneralProperty_SFIP_102015.pdf::p24::c008,,,same-page,2
+E0_C1_A1_R1,HO-GP-Q-MC-06,GP,True,1,1,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,F-123_GeneralProperty_SFIP_102015.pdf::p7::c005,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,,same-page,2
+E0_C1_A1_R1,HO-GP-Q-MC-07,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p17::c002,F-123_GeneralProperty_SFIP_102015.pdf::p14::c004,,,same-page,2
+E0_C1_A1_R1,HO-GP-Q-MC-08,GP,True,1,1,0,1,-1,F-123_GeneralProperty_SFIP_102015.pdf::p10::c004,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,same-page,2
+E0_C1_A1_R1,HO-RCBAP-Q-MC-01,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c013,FEMA_RCBAP_SFIP_2021.pdf::p17::c003,,,same-page,3
+E0_C1_A1_R1,HO-RCBAP-Q-MC-02,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p15::c011 | FEMA_RCBAP_SFIP_2021.pdf::p15::c012,FEMA_RCBAP_SFIP_2021.pdf::p15::c007 | FEMA_RCBAP_SFIP_2021.pdf::p9::c001,,,same-page,5
+E0_C1_A1_R1,HO-RCBAP-Q-MC-03,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c015 | FEMA_RCBAP_SFIP_2021.pdf::p8::c016,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p8::c008,,,same-page,2
+E0_C1_A1_R1,HO-RCBAP-Q-MC-04,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p12::c001 | FEMA_RCBAP_SFIP_2021.pdf::p27::c003,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p4::c027,,,same-page,2
+E0_C1_A1_R1,HO-RCBAP-Q-MC-05,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p13::c003 | FEMA_RCBAP_SFIP_2021.pdf::p27::c001,FEMA_RCBAP_SFIP_2021.pdf::p21::c006 | FEMA_RCBAP_SFIP_2021.pdf::p23::c007,,,same-page,2
+E0_C1_A1_R1,HO-RCBAP-Q-MC-06,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p9::c007,FEMA_RCBAP_SFIP_2021.pdf::p22::c007,,,same-page,2
+E0_C1_A1_R1,HO-RCBAP-Q-MC-07,RCBAP,True,1,1,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,FEMA_RCBAP_SFIP_2021.pdf::p11::c002,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,,same-page,2
+E0_C1_A1_R1,HO-RCBAP-Q-MC-08,RCBAP,False,0,0,0,0,0,,,,,same-page,4
+E1_C0_A0_R0,HO-DW-Q-MC-01,DW,False,0,0,0,0,0,,,,,same-page,3
+E1_C0_A0_R0,HO-DW-Q-MC-02,DW,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-DW-Q-MC-03,DW,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-DW-Q-MC-04,DW,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-DW-Q-MC-05,DW,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-DW-Q-MC-06,DW,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-DW-Q-MC-07,DW,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-DW-Q-MC-08,DW,False,0,0,0,0,0,,,,,cross-page,4
+E1_C0_A0_R0,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-GP-Q-MC-02,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-GP-Q-MC-03,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-GP-Q-MC-04,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-GP-Q-MC-05,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-GP-Q-MC-06,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-GP-Q-MC-07,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-GP-Q-MC-08,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-RCBAP-Q-MC-01,RCBAP,False,0,0,0,0,0,,,,,same-page,3
+E1_C0_A0_R0,HO-RCBAP-Q-MC-02,RCBAP,False,0,0,0,0,0,,,,,same-page,5
+E1_C0_A0_R0,HO-RCBAP-Q-MC-03,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-RCBAP-Q-MC-04,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-RCBAP-Q-MC-05,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-RCBAP-Q-MC-06,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-RCBAP-Q-MC-07,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R0,HO-RCBAP-Q-MC-08,RCBAP,False,0,0,0,0,0,,,,,same-page,4
+E1_C0_A0_R1,HO-DW-Q-MC-01,DW,False,0,0,0,0,0,,,,,same-page,3
+E1_C0_A0_R1,HO-DW-Q-MC-02,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E1_C0_A0_R1,HO-DW-Q-MC-03,DW,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R1,HO-DW-Q-MC-04,DW,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R1,HO-DW-Q-MC-05,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p1::c001,,,same-page,2
+E1_C0_A0_R1,HO-DW-Q-MC-06,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c004,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c003 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c003,,,same-page,2
+E1_C0_A0_R1,HO-DW-Q-MC-07,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c010 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p5::c006,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E1_C0_A0_R1,HO-DW-Q-MC-08,DW,False,0,0,0,0,0,,,,,cross-page,4
+E1_C0_A0_R1,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R1,HO-GP-Q-MC-02,GP,True,2,2,0,1,-1,F-123_GeneralProperty_SFIP_102015.pdf::p10::c009 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c010,F-123_GeneralProperty_SFIP_102015.pdf::p3::c002 | F-123_GeneralProperty_SFIP_102015.pdf::p6::c001,,F-123_GeneralProperty_SFIP_102015.pdf::p6::c001,same-page,2
+E1_C0_A0_R1,HO-GP-Q-MC-03,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p8::c006,F-123_GeneralProperty_SFIP_102015.pdf::p4::c011,,,same-page,2
+E1_C0_A0_R1,HO-GP-Q-MC-04,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p14::c001 | F-123_GeneralProperty_SFIP_102015.pdf::p9::c001,F-123_GeneralProperty_SFIP_102015.pdf::p3::c003 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c011,,,same-page,2
+E1_C0_A0_R1,HO-GP-Q-MC-05,GP,True,1,1,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c005,F-123_GeneralProperty_SFIP_102015.pdf::p24::c008,F-123_GeneralProperty_SFIP_102015.pdf::p9::c005,,same-page,2
+E1_C0_A0_R1,HO-GP-Q-MC-06,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R1,HO-GP-Q-MC-07,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p17::c002,F-123_GeneralProperty_SFIP_102015.pdf::p14::c004,,,same-page,2
+E1_C0_A0_R1,HO-GP-Q-MC-08,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R1,HO-RCBAP-Q-MC-01,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c013,FEMA_RCBAP_SFIP_2021.pdf::p17::c003,,,same-page,3
+E1_C0_A0_R1,HO-RCBAP-Q-MC-02,RCBAP,False,0,0,0,0,0,,,,,same-page,5
+E1_C0_A0_R1,HO-RCBAP-Q-MC-03,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p7::c004,FEMA_RCBAP_SFIP_2021.pdf::p3::c012,,,same-page,2
+E1_C0_A0_R1,HO-RCBAP-Q-MC-04,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p26::c008 | FEMA_RCBAP_SFIP_2021.pdf::p27::c003,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p4::c027,,,same-page,2
+E1_C0_A0_R1,HO-RCBAP-Q-MC-05,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p12::c001 | FEMA_RCBAP_SFIP_2021.pdf::p21::c009,FEMA_RCBAP_SFIP_2021.pdf::p21::c006 | FEMA_RCBAP_SFIP_2021.pdf::p23::c007,,,same-page,2
+E1_C0_A0_R1,HO-RCBAP-Q-MC-06,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p5::c015,FEMA_RCBAP_SFIP_2021.pdf::p22::c007,,,same-page,2
+E1_C0_A0_R1,HO-RCBAP-Q-MC-07,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A0_R1,HO-RCBAP-Q-MC-08,RCBAP,True,1,1,0,1,-1,FEMA_RCBAP_SFIP_2021.pdf::p21::c016,FEMA_RCBAP_SFIP_2021.pdf::p27::c002,,FEMA_RCBAP_SFIP_2021.pdf::p27::c002,same-page,4
+E1_C0_A1_R0,HO-DW-Q-MC-01,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c006 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,,same-page,3
+E1_C0_A1_R0,HO-DW-Q-MC-02,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c006 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E1_C0_A1_R0,HO-DW-Q-MC-03,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,,same-page,2
+E1_C0_A1_R0,HO-DW-Q-MC-04,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c007 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p3::c012 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p4::c022,,,same-page,2
+E1_C0_A1_R0,HO-DW-Q-MC-05,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c009 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p1::c001 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p5::c006,,,same-page,2
+E1_C0_A1_R0,HO-DW-Q-MC-06,DW,True,1,1,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c001,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c003,GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c001,,same-page,2
+E1_C0_A1_R0,HO-DW-Q-MC-07,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p9::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E1_C0_A1_R0,HO-DW-Q-MC-08,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,GOVPUB-HS5_100-PURL-gpo74869.pdf::p22::c015 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c003,GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,,cross-page,4
+E1_C0_A1_R0,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A1_R0,HO-GP-Q-MC-02,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p22::c016,F-123_GeneralProperty_SFIP_102015.pdf::p3::c002,,,same-page,2
+E1_C0_A1_R0,HO-GP-Q-MC-03,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p7::c001 | F-123_GeneralProperty_SFIP_102015.pdf::p7::c003,F-123_GeneralProperty_SFIP_102015.pdf::p14::c001 | F-123_GeneralProperty_SFIP_102015.pdf::p4::c011,,,same-page,2
+E1_C0_A1_R0,HO-GP-Q-MC-04,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p8::c005 | F-123_GeneralProperty_SFIP_102015.pdf::p8::c007,F-123_GeneralProperty_SFIP_102015.pdf::p3::c003 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c011,,,same-page,2
+E1_C0_A1_R0,HO-GP-Q-MC-05,GP,True,2,2,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c002 | F-123_GeneralProperty_SFIP_102015.pdf::p9::c003,F-123_GeneralProperty_SFIP_102015.pdf::p10::c006 | F-123_GeneralProperty_SFIP_102015.pdf::p24::c008,F-123_GeneralProperty_SFIP_102015.pdf::p9::c002,,same-page,2
+E1_C0_A1_R0,HO-GP-Q-MC-06,GP,True,1,1,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,F-123_GeneralProperty_SFIP_102015.pdf::p7::c005,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,,same-page,2
+E1_C0_A1_R0,HO-GP-Q-MC-07,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p17::c002,F-123_GeneralProperty_SFIP_102015.pdf::p14::c004,,,same-page,2
+E1_C0_A1_R0,HO-GP-Q-MC-08,GP,True,2,2,0,1,-1,F-123_GeneralProperty_SFIP_102015.pdf::p11::c007 | F-123_GeneralProperty_SFIP_102015.pdf::p11::c008,F-123_GeneralProperty_SFIP_102015.pdf::p10::c003 | F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,same-page,2
+E1_C0_A1_R0,HO-RCBAP-Q-MC-01,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c013,FEMA_RCBAP_SFIP_2021.pdf::p17::c003,,,same-page,3
+E1_C0_A1_R0,HO-RCBAP-Q-MC-02,RCBAP,True,2,2,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p3::c010 | FEMA_RCBAP_SFIP_2021.pdf::p3::c011,FEMA_RCBAP_SFIP_2021.pdf::p15::c007 | FEMA_RCBAP_SFIP_2021.pdf::p9::c001,FEMA_RCBAP_SFIP_2021.pdf::p3::c011,,same-page,5
+E1_C0_A1_R0,HO-RCBAP-Q-MC-03,RCBAP,True,2,2,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p27::c004 | FEMA_RCBAP_SFIP_2021.pdf::p7::c007,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p8::c008,FEMA_RCBAP_SFIP_2021.pdf::p7::c007,,same-page,2
+E1_C0_A1_R0,HO-RCBAP-Q-MC-04,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p11::c002 | FEMA_RCBAP_SFIP_2021.pdf::p11::c003,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p4::c027,,,same-page,2
+E1_C0_A1_R0,HO-RCBAP-Q-MC-05,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p13::c002 | FEMA_RCBAP_SFIP_2021.pdf::p13::c003,FEMA_RCBAP_SFIP_2021.pdf::p21::c006 | FEMA_RCBAP_SFIP_2021.pdf::p23::c007,,,same-page,2
+E1_C0_A1_R0,HO-RCBAP-Q-MC-06,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p22::c001 | FEMA_RCBAP_SFIP_2021.pdf::p22::c002,FEMA_RCBAP_SFIP_2021.pdf::p22::c007 | FEMA_RCBAP_SFIP_2021.pdf::p8::c016,,,same-page,2
+E1_C0_A1_R0,HO-RCBAP-Q-MC-07,RCBAP,True,2,2,0,1,-1,FEMA_RCBAP_SFIP_2021.pdf::p15::c015 | FEMA_RCBAP_SFIP_2021.pdf::p3::c012,FEMA_RCBAP_SFIP_2021.pdf::p11::c002 | FEMA_RCBAP_SFIP_2021.pdf::p26::c007,,FEMA_RCBAP_SFIP_2021.pdf::p26::c007,same-page,2
+E1_C0_A1_R0,HO-RCBAP-Q-MC-08,RCBAP,False,0,0,0,0,0,,,,,same-page,4
+E1_C0_A1_R1,HO-DW-Q-MC-01,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c006 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,,same-page,3
+E1_C0_A1_R1,HO-DW-Q-MC-02,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p9::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c008,,,same-page,2
+E1_C0_A1_R1,HO-DW-Q-MC-03,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,,same-page,2
+E1_C0_A1_R1,HO-DW-Q-MC-04,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c007 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p3::c012 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p4::c022,,,same-page,2
+E1_C0_A1_R1,HO-DW-Q-MC-05,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c009,GOVPUB-HS5_100-PURL-gpo74869.pdf::p1::c001,,,same-page,2
+E1_C0_A1_R1,HO-DW-Q-MC-06,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c004,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c003 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c003,,,same-page,2
+E1_C0_A1_R1,HO-DW-Q-MC-07,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p9::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E1_C0_A1_R1,HO-DW-Q-MC-08,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,GOVPUB-HS5_100-PURL-gpo74869.pdf::p22::c015 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c003,GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,,cross-page,4
+E1_C0_A1_R1,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C0_A1_R1,HO-GP-Q-MC-02,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,F-123_GeneralProperty_SFIP_102015.pdf::p3::c002,,,same-page,2
+E1_C0_A1_R1,HO-GP-Q-MC-03,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p7::c003,F-123_GeneralProperty_SFIP_102015.pdf::p4::c011,,,same-page,2
+E1_C0_A1_R1,HO-GP-Q-MC-04,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p8::c005 | F-123_GeneralProperty_SFIP_102015.pdf::p8::c007,F-123_GeneralProperty_SFIP_102015.pdf::p3::c003 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c011,,,same-page,2
+E1_C0_A1_R1,HO-GP-Q-MC-05,GP,True,2,2,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c002 | F-123_GeneralProperty_SFIP_102015.pdf::p9::c003,F-123_GeneralProperty_SFIP_102015.pdf::p10::c006 | F-123_GeneralProperty_SFIP_102015.pdf::p24::c008,F-123_GeneralProperty_SFIP_102015.pdf::p9::c002,,same-page,2
+E1_C0_A1_R1,HO-GP-Q-MC-06,GP,True,1,1,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,F-123_GeneralProperty_SFIP_102015.pdf::p7::c005,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,,same-page,2
+E1_C0_A1_R1,HO-GP-Q-MC-07,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p17::c002,F-123_GeneralProperty_SFIP_102015.pdf::p14::c004,,,same-page,2
+E1_C0_A1_R1,HO-GP-Q-MC-08,GP,True,1,1,0,1,-1,F-123_GeneralProperty_SFIP_102015.pdf::p10::c004,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,same-page,2
+E1_C0_A1_R1,HO-RCBAP-Q-MC-01,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c013,FEMA_RCBAP_SFIP_2021.pdf::p17::c003,,,same-page,3
+E1_C0_A1_R1,HO-RCBAP-Q-MC-02,RCBAP,True,2,2,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p3::c011 | FEMA_RCBAP_SFIP_2021.pdf::p8::c015,FEMA_RCBAP_SFIP_2021.pdf::p15::c007 | FEMA_RCBAP_SFIP_2021.pdf::p9::c001,FEMA_RCBAP_SFIP_2021.pdf::p3::c011,,same-page,5
+E1_C0_A1_R1,HO-RCBAP-Q-MC-03,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p27::c004,FEMA_RCBAP_SFIP_2021.pdf::p3::c012,,,same-page,2
+E1_C0_A1_R1,HO-RCBAP-Q-MC-04,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p11::c002 | FEMA_RCBAP_SFIP_2021.pdf::p11::c003,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p4::c027,,,same-page,2
+E1_C0_A1_R1,HO-RCBAP-Q-MC-05,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p13::c002 | FEMA_RCBAP_SFIP_2021.pdf::p13::c003,FEMA_RCBAP_SFIP_2021.pdf::p21::c006 | FEMA_RCBAP_SFIP_2021.pdf::p23::c007,,,same-page,2
+E1_C0_A1_R1,HO-RCBAP-Q-MC-06,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p9::c007,FEMA_RCBAP_SFIP_2021.pdf::p22::c007,,,same-page,2
+E1_C0_A1_R1,HO-RCBAP-Q-MC-07,RCBAP,True,2,2,0,1,-1,FEMA_RCBAP_SFIP_2021.pdf::p15::c015 | FEMA_RCBAP_SFIP_2021.pdf::p3::c012,FEMA_RCBAP_SFIP_2021.pdf::p11::c002 | FEMA_RCBAP_SFIP_2021.pdf::p26::c007,,FEMA_RCBAP_SFIP_2021.pdf::p26::c007,same-page,2
+E1_C0_A1_R1,HO-RCBAP-Q-MC-08,RCBAP,False,0,0,0,0,0,,,,,same-page,4
+E1_C1_A0_R0,HO-DW-Q-MC-01,DW,False,0,0,0,0,0,,,,,same-page,3
+E1_C1_A0_R0,HO-DW-Q-MC-02,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E1_C1_A0_R0,HO-DW-Q-MC-03,DW,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A0_R0,HO-DW-Q-MC-04,DW,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A0_R0,HO-DW-Q-MC-05,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p1::c001,,,same-page,2
+E1_C1_A0_R0,HO-DW-Q-MC-06,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c006 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p3::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c003 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c003,,,same-page,2
+E1_C1_A0_R0,HO-DW-Q-MC-07,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008,,,same-page,2
+E1_C1_A0_R0,HO-DW-Q-MC-08,DW,False,0,0,0,0,0,,,,,cross-page,4
+E1_C1_A0_R0,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A0_R0,HO-GP-Q-MC-02,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A0_R0,HO-GP-Q-MC-03,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A0_R0,HO-GP-Q-MC-04,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A0_R0,HO-GP-Q-MC-05,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p10::c009 | F-123_GeneralProperty_SFIP_102015.pdf::p3::c002,F-123_GeneralProperty_SFIP_102015.pdf::p10::c006 | F-123_GeneralProperty_SFIP_102015.pdf::p24::c008,,,same-page,2
+E1_C1_A0_R0,HO-GP-Q-MC-06,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p15::c002 | F-123_GeneralProperty_SFIP_102015.pdf::p17::c001,F-123_GeneralProperty_SFIP_102015.pdf::p7::c005 | F-123_GeneralProperty_SFIP_102015.pdf::p9::c010,,,same-page,2
+E1_C1_A0_R0,HO-GP-Q-MC-07,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A0_R0,HO-GP-Q-MC-08,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A0_R0,HO-RCBAP-Q-MC-01,RCBAP,False,0,0,0,0,0,,,,,same-page,3
+E1_C1_A0_R0,HO-RCBAP-Q-MC-02,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p15::c012,FEMA_RCBAP_SFIP_2021.pdf::p9::c001,,,same-page,5
+E1_C1_A0_R0,HO-RCBAP-Q-MC-03,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p16::c002 | FEMA_RCBAP_SFIP_2021.pdf::p9::c007,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p8::c008,,,same-page,2
+E1_C1_A0_R0,HO-RCBAP-Q-MC-04,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A0_R0,HO-RCBAP-Q-MC-05,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A0_R0,HO-RCBAP-Q-MC-06,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p13::c009,FEMA_RCBAP_SFIP_2021.pdf::p22::c007,,,same-page,2
+E1_C1_A0_R0,HO-RCBAP-Q-MC-07,RCBAP,True,1,1,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,FEMA_RCBAP_SFIP_2021.pdf::p11::c002,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,,same-page,2
+E1_C1_A0_R0,HO-RCBAP-Q-MC-08,RCBAP,False,0,0,0,0,0,,,,,same-page,4
+E1_C1_A0_R1,HO-DW-Q-MC-01,DW,False,0,0,0,0,0,,,,,same-page,3
+E1_C1_A0_R1,HO-DW-Q-MC-02,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p12::c004,GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E1_C1_A0_R1,HO-DW-Q-MC-03,DW,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A0_R1,HO-DW-Q-MC-04,DW,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A0_R1,HO-DW-Q-MC-05,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c009,GOVPUB-HS5_100-PURL-gpo74869.pdf::p1::c001,,,same-page,2
+E1_C1_A0_R1,HO-DW-Q-MC-06,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c001,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c003 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c003,,,same-page,2
+E1_C1_A0_R1,HO-DW-Q-MC-07,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c010 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E1_C1_A0_R1,HO-DW-Q-MC-08,DW,False,0,0,0,0,0,,,,,cross-page,4
+E1_C1_A0_R1,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A0_R1,HO-GP-Q-MC-02,GP,True,2,2,0,1,-1,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c010,F-123_GeneralProperty_SFIP_102015.pdf::p3::c002 | F-123_GeneralProperty_SFIP_102015.pdf::p6::c001,,F-123_GeneralProperty_SFIP_102015.pdf::p6::c001,same-page,2
+E1_C1_A0_R1,HO-GP-Q-MC-03,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p8::c006,F-123_GeneralProperty_SFIP_102015.pdf::p4::c011,,,same-page,2
+E1_C1_A0_R1,HO-GP-Q-MC-04,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p14::c001 | F-123_GeneralProperty_SFIP_102015.pdf::p9::c001,F-123_GeneralProperty_SFIP_102015.pdf::p3::c003 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c011,,,same-page,2
+E1_C1_A0_R1,HO-GP-Q-MC-05,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p10::c009 | F-123_GeneralProperty_SFIP_102015.pdf::p14::c003,F-123_GeneralProperty_SFIP_102015.pdf::p10::c006 | F-123_GeneralProperty_SFIP_102015.pdf::p24::c008,,,same-page,2
+E1_C1_A0_R1,HO-GP-Q-MC-06,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p10::c009 | F-123_GeneralProperty_SFIP_102015.pdf::p8::c006,F-123_GeneralProperty_SFIP_102015.pdf::p7::c005 | F-123_GeneralProperty_SFIP_102015.pdf::p9::c010,,,same-page,2
+E1_C1_A0_R1,HO-GP-Q-MC-07,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p17::c002,F-123_GeneralProperty_SFIP_102015.pdf::p14::c004,,,same-page,2
+E1_C1_A0_R1,HO-GP-Q-MC-08,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A0_R1,HO-RCBAP-Q-MC-01,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c013,FEMA_RCBAP_SFIP_2021.pdf::p17::c003,,,same-page,3
+E1_C1_A0_R1,HO-RCBAP-Q-MC-02,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p15::c012,FEMA_RCBAP_SFIP_2021.pdf::p9::c001,,,same-page,5
+E1_C1_A0_R1,HO-RCBAP-Q-MC-03,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c016 | FEMA_RCBAP_SFIP_2021.pdf::p9::c007,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p8::c008,,,same-page,2
+E1_C1_A0_R1,HO-RCBAP-Q-MC-04,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p12::c001 | FEMA_RCBAP_SFIP_2021.pdf::p27::c003,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p4::c027,,,same-page,2
+E1_C1_A0_R1,HO-RCBAP-Q-MC-05,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p12::c001 | FEMA_RCBAP_SFIP_2021.pdf::p27::c001,FEMA_RCBAP_SFIP_2021.pdf::p21::c006 | FEMA_RCBAP_SFIP_2021.pdf::p23::c007,,,same-page,2
+E1_C1_A0_R1,HO-RCBAP-Q-MC-06,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p13::c002,FEMA_RCBAP_SFIP_2021.pdf::p22::c007,,,same-page,2
+E1_C1_A0_R1,HO-RCBAP-Q-MC-07,RCBAP,True,1,1,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,FEMA_RCBAP_SFIP_2021.pdf::p11::c002,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,,same-page,2
+E1_C1_A0_R1,HO-RCBAP-Q-MC-08,RCBAP,True,1,1,0,1,-1,FEMA_RCBAP_SFIP_2021.pdf::p21::c016,FEMA_RCBAP_SFIP_2021.pdf::p27::c002,,FEMA_RCBAP_SFIP_2021.pdf::p27::c002,same-page,4
+E1_C1_A1_R0,HO-DW-Q-MC-01,DW,True,1,1,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,,same-page,3
+E1_C1_A1_R0,HO-DW-Q-MC-02,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c006 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E1_C1_A1_R0,HO-DW-Q-MC-03,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,,same-page,2
+E1_C1_A1_R0,HO-DW-Q-MC-04,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c007 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p3::c012 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p4::c022,,,same-page,2
+E1_C1_A1_R0,HO-DW-Q-MC-05,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c009 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c005,GOVPUB-HS5_100-PURL-gpo74869.pdf::p1::c001 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p5::c006,,,same-page,2
+E1_C1_A1_R0,HO-DW-Q-MC-06,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c003,,,same-page,2
+E1_C1_A1_R0,HO-DW-Q-MC-07,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p9::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E1_C1_A1_R0,HO-DW-Q-MC-08,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,GOVPUB-HS5_100-PURL-gpo74869.pdf::p22::c015 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c003,GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,,cross-page,4
+E1_C1_A1_R0,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A1_R0,HO-GP-Q-MC-02,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,F-123_GeneralProperty_SFIP_102015.pdf::p3::c002,,,same-page,2
+E1_C1_A1_R0,HO-GP-Q-MC-03,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p14::c002,F-123_GeneralProperty_SFIP_102015.pdf::p4::c011,,,same-page,2
+E1_C1_A1_R0,HO-GP-Q-MC-04,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p8::c005 | F-123_GeneralProperty_SFIP_102015.pdf::p8::c007,F-123_GeneralProperty_SFIP_102015.pdf::p3::c003 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c011,,,same-page,2
+E1_C1_A1_R0,HO-GP-Q-MC-05,GP,True,2,2,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p3::c002 | F-123_GeneralProperty_SFIP_102015.pdf::p9::c002,F-123_GeneralProperty_SFIP_102015.pdf::p10::c006 | F-123_GeneralProperty_SFIP_102015.pdf::p24::c008,F-123_GeneralProperty_SFIP_102015.pdf::p9::c002,,same-page,2
+E1_C1_A1_R0,HO-GP-Q-MC-06,GP,True,1,1,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,F-123_GeneralProperty_SFIP_102015.pdf::p7::c005,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,,same-page,2
+E1_C1_A1_R0,HO-GP-Q-MC-07,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A1_R0,HO-GP-Q-MC-08,GP,True,2,2,0,1,-1,F-123_GeneralProperty_SFIP_102015.pdf::p11::c007 | F-123_GeneralProperty_SFIP_102015.pdf::p11::c008,F-123_GeneralProperty_SFIP_102015.pdf::p10::c003 | F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,same-page,2
+E1_C1_A1_R0,HO-RCBAP-Q-MC-01,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c013,FEMA_RCBAP_SFIP_2021.pdf::p17::c003,,,same-page,3
+E1_C1_A1_R0,HO-RCBAP-Q-MC-02,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p15::c011 | FEMA_RCBAP_SFIP_2021.pdf::p15::c012,FEMA_RCBAP_SFIP_2021.pdf::p15::c007 | FEMA_RCBAP_SFIP_2021.pdf::p9::c001,,,same-page,5
+E1_C1_A1_R0,HO-RCBAP-Q-MC-03,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p9::c007 | FEMA_RCBAP_SFIP_2021.pdf::p9::c008,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p8::c008,,,same-page,2
+E1_C1_A1_R0,HO-RCBAP-Q-MC-04,RCBAP,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A1_R0,HO-RCBAP-Q-MC-05,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p13::c003 | FEMA_RCBAP_SFIP_2021.pdf::p19::c007,FEMA_RCBAP_SFIP_2021.pdf::p21::c006 | FEMA_RCBAP_SFIP_2021.pdf::p23::c007,,,same-page,2
+E1_C1_A1_R0,HO-RCBAP-Q-MC-06,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p9::c007,FEMA_RCBAP_SFIP_2021.pdf::p22::c007,,,same-page,2
+E1_C1_A1_R0,HO-RCBAP-Q-MC-07,RCBAP,True,1,1,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,FEMA_RCBAP_SFIP_2021.pdf::p11::c002,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,,same-page,2
+E1_C1_A1_R0,HO-RCBAP-Q-MC-08,RCBAP,False,0,0,0,0,0,,,,,same-page,4
+E1_C1_A1_R1,HO-DW-Q-MC-01,DW,True,1,1,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c008,,same-page,3
+E1_C1_A1_R1,HO-DW-Q-MC-02,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p12::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p9::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p17::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p8::c004,,,same-page,2
+E1_C1_A1_R1,HO-DW-Q-MC-03,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c008 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c002,GOVPUB-HS5_100-PURL-gpo74869.pdf::p10::c010,,same-page,2
+E1_C1_A1_R1,HO-DW-Q-MC-04,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c007 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p15::c008,GOVPUB-HS5_100-PURL-gpo74869.pdf::p3::c012 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p4::c022,,,same-page,2
+E1_C1_A1_R1,HO-DW-Q-MC-05,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p11::c009,GOVPUB-HS5_100-PURL-gpo74869.pdf::p1::c001,,,same-page,2
+E1_C1_A1_R1,HO-DW-Q-MC-06,DW,True,2,2,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c004,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c003 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p27::c003,,,same-page,2
+E1_C1_A1_R1,HO-DW-Q-MC-07,DW,True,1,1,0,0,0,GOVPUB-HS5_100-PURL-gpo74869.pdf::p9::c007,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008,,,same-page,2
+E1_C1_A1_R1,HO-DW-Q-MC-08,DW,True,2,2,1,0,1,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,GOVPUB-HS5_100-PURL-gpo74869.pdf::p22::c015 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c003,GOVPUB-HS5_100-PURL-gpo74869.pdf::p26::c006,,cross-page,4
+E1_C1_A1_R1,HO-GP-Q-MC-01,GP,False,0,0,0,0,0,,,,,same-page,2
+E1_C1_A1_R1,HO-GP-Q-MC-02,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,F-123_GeneralProperty_SFIP_102015.pdf::p3::c002,,,same-page,2
+E1_C1_A1_R1,HO-GP-Q-MC-03,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p8::c006,F-123_GeneralProperty_SFIP_102015.pdf::p4::c011,,,same-page,2
+E1_C1_A1_R1,HO-GP-Q-MC-04,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p8::c005 | F-123_GeneralProperty_SFIP_102015.pdf::p8::c007,F-123_GeneralProperty_SFIP_102015.pdf::p3::c003 | F-123_GeneralProperty_SFIP_102015.pdf::p5::c011,,,same-page,2
+E1_C1_A1_R1,HO-GP-Q-MC-05,GP,True,2,2,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p10::c009 | F-123_GeneralProperty_SFIP_102015.pdf::p14::c003,F-123_GeneralProperty_SFIP_102015.pdf::p10::c006 | F-123_GeneralProperty_SFIP_102015.pdf::p24::c008,,,same-page,2
+E1_C1_A1_R1,HO-GP-Q-MC-06,GP,True,1,1,1,0,1,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,F-123_GeneralProperty_SFIP_102015.pdf::p7::c005,F-123_GeneralProperty_SFIP_102015.pdf::p9::c012,,same-page,2
+E1_C1_A1_R1,HO-GP-Q-MC-07,GP,True,1,1,0,0,0,F-123_GeneralProperty_SFIP_102015.pdf::p17::c002,F-123_GeneralProperty_SFIP_102015.pdf::p14::c004,,,same-page,2
+E1_C1_A1_R1,HO-GP-Q-MC-08,GP,True,1,1,0,1,-1,F-123_GeneralProperty_SFIP_102015.pdf::p10::c004,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,,F-123_GeneralProperty_SFIP_102015.pdf::p11::c005,same-page,2
+E1_C1_A1_R1,HO-RCBAP-Q-MC-01,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c013,FEMA_RCBAP_SFIP_2021.pdf::p17::c003,,,same-page,3
+E1_C1_A1_R1,HO-RCBAP-Q-MC-02,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p15::c011 | FEMA_RCBAP_SFIP_2021.pdf::p15::c012,FEMA_RCBAP_SFIP_2021.pdf::p15::c007 | FEMA_RCBAP_SFIP_2021.pdf::p9::c001,,,same-page,5
+E1_C1_A1_R1,HO-RCBAP-Q-MC-03,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p8::c015 | FEMA_RCBAP_SFIP_2021.pdf::p8::c016,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p8::c008,,,same-page,2
+E1_C1_A1_R1,HO-RCBAP-Q-MC-04,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p12::c001 | FEMA_RCBAP_SFIP_2021.pdf::p27::c003,FEMA_RCBAP_SFIP_2021.pdf::p3::c012 | FEMA_RCBAP_SFIP_2021.pdf::p4::c027,,,same-page,2
+E1_C1_A1_R1,HO-RCBAP-Q-MC-05,RCBAP,True,2,2,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p13::c003 | FEMA_RCBAP_SFIP_2021.pdf::p27::c001,FEMA_RCBAP_SFIP_2021.pdf::p21::c006 | FEMA_RCBAP_SFIP_2021.pdf::p23::c007,,,same-page,2
+E1_C1_A1_R1,HO-RCBAP-Q-MC-06,RCBAP,True,1,1,0,0,0,FEMA_RCBAP_SFIP_2021.pdf::p9::c007,FEMA_RCBAP_SFIP_2021.pdf::p22::c007,,,same-page,2
+E1_C1_A1_R1,HO-RCBAP-Q-MC-07,RCBAP,True,1,1,1,0,1,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,FEMA_RCBAP_SFIP_2021.pdf::p11::c002,FEMA_RCBAP_SFIP_2021.pdf::p26::c006,,same-page,2
+E1_C1_A1_R1,HO-RCBAP-Q-MC-08,RCBAP,False,0,0,0,0,0,,,,,same-page,4

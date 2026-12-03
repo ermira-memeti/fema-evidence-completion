@@ -1,0 +1,25 @@
+question_id,policy_code,question_text,required_evidence_units,required_distinct_chunks,locality_stratum,evidence_complexity,has_adjacent_gold_pair,not_equal_units_and_distinct_chunks
+FEMA-DW-001,DW,Is personal property located outside a building covered?,1,1,same-page,single-chunk,False,False
+FEMA-DW-002,DW,Are recreational vehicles covered under the Dwelling Form?,2,1,same-page,single-chunk,False,True
+FEMA-DW-003,DW,"What happens to the deductible when a building under construction, alteration, or repair lacks at least two rigid exterior walls and a fully secured roof?",1,1,same-page,single-chunk,False,False
+FEMA-DW-004,DW,Are building and personal property subject to the same deductible in a flood loss under the Dwelling Form?,1,1,same-page,single-chunk,False,False
+FEMA-DW-005,DW,Which benefits are exempt from the deductible under the Dwelling Form?,1,1,same-page,single-chunk,False,False
+FEMA-DW-006,DW,"Under continuous lake flooding, when may the insurer make a payment before further building damage occurs?",2,1,same-page,single-chunk,False,True
+FEMA-DW-007,DW,What conditions must a single-family dwelling satisfy to qualify for Replacement Cost loss settlement?,2,2,same-page,multi-chunk,True,False
+FEMA-DW-008,DW,How is the maximum payment determined under Replacement Cost loss settlement for a qualifying dwelling?,3,2,same-page,multi-chunk,True,True
+FEMA-GP-001,GP,Is personal property located outside the fully enclosed insured building covered?,1,1,same-page,single-chunk,False,False
+FEMA-GP-002,GP,Are self-propelled vehicles or machines covered under the policy?,2,2,same-page,multi-chunk,True,False
+FEMA-GP-003,GP,"Are land, landscaping, growing crops, or animals covered?",1,1,same-page,single-chunk,False,False
+FEMA-GP-004,GP,"What is the maximum payment available under Coverage D—Increased Cost of Compliance, and what overall limit applies when Coverage A and Coverage D are combined?",2,2,same-page,multi-chunk,False,False
+FEMA-GP-005,GP,Is a separate deductible charged for a claim under Coverage D—Increased Cost of Compliance?,1,1,same-page,single-chunk,False,False
+FEMA-GP-006,GP,"What happens to the deductible when a building under construction, alteration, or repair lacks at least two rigid exterior walls and a fully secured roof at the time of loss?",1,1,same-page,single-chunk,False,False
+FEMA-GP-007,GP,Does one deductible apply jointly to building and personal property in the same flood loss?,1,1,same-page,single-chunk,False,False
+FEMA-GP-008,GP,Which covered benefits are exempt from the deductible under the General Property Form?,1,1,same-page,single-chunk,False,False
+FEMA-RCBAP-001,RCBAP,"Are costs required to comply with an ordinance or law for construction, demolition, remodeling, renovation, or repair covered by the policy?",3,3,cross-page,multi-chunk,True,False
+FEMA-RCBAP-002,RCBAP,Is damage caused by earth movement covered when the earth movement itself results from a flood?,2,2,same-page,multi-chunk,False,False
+FEMA-RCBAP-003,RCBAP,"What happens to the deductible when a building under construction, alteration, or repair does not have at least two rigid exterior walls and a fully secured roof?",1,1,same-page,single-chunk,False,False
+FEMA-RCBAP-004,RCBAP,Does a deductible apply to Loss Avoidance Measures or Increased Cost of Compliance coverage?,2,1,same-page,single-chunk,False,True
+FEMA-RCBAP-005,RCBAP,Does one deductible apply jointly to building and personal property in the same flood loss?,1,1,same-page,single-chunk,False,False
+FEMA-RCBAP-006,RCBAP,When is a coinsurance penalty imposed on an RCBAP building loss?,1,1,same-page,single-chunk,False,False
+FEMA-RCBAP-007,RCBAP,How is the loss payment calculated when the amount of building insurance is below the required coinsurance amount?,4,4,same-page,multi-chunk,True,False
+FEMA-RCBAP-008,RCBAP,"Under continuous lake flooding, when may an RCBAP insured receive payment before further building damage occurs?",2,1,same-page,single-chunk,False,True

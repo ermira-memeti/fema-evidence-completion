@@ -1,0 +1,3 @@
+split,questions,single_passage_questions,multi_passage_questions,same_page_required_sets,cross_page_required_sets,annotated_evidence_rows,distinct_gold_chunks_by_question
+development,24,17,7,23,1,39,34
+heldout,24,0,24,23,1,57,57

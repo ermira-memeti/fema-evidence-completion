@@ -1,0 +1,29 @@
+stratum_type,stratum_value,method,questions,complete_at5,ecs_at5,hit_at5
+policy_code,DW,Full-IKO-V2,8,0.5,0.6875,0.875
+policy_code,DW,Hybrid-RRF,8,0.25,0.5520833333333333,0.875
+policy_code,DW,Selective-IKO-V2,8,0.375,0.6145833333333333,0.875
+policy_code,DW,Sparse-IKO,8,0.5,0.65625,0.875
+policy_code,GP,Full-IKO-V2,8,0.625,0.6875,0.75
+policy_code,GP,Hybrid-RRF,8,0.625,0.6875,0.75
+policy_code,GP,Selective-IKO-V2,8,0.625,0.6875,0.75
+policy_code,GP,Sparse-IKO,8,0.625,0.75,0.875
+policy_code,RCBAP,Full-IKO-V2,8,0.625,0.7625,0.875
+policy_code,RCBAP,Hybrid-RRF,8,0.5,0.7,0.875
+policy_code,RCBAP,Selective-IKO-V2,8,0.5,0.7,0.875
+policy_code,RCBAP,Sparse-IKO,8,0.5,0.7,0.875
+evidence_size_stratum,2 chunks,Full-IKO-V2,19,0.631578947368421,0.7105263157894737,0.7894736842105263
+evidence_size_stratum,2 chunks,Hybrid-RRF,19,0.5263157894736842,0.6578947368421053,0.7894736842105263
+evidence_size_stratum,2 chunks,Selective-IKO-V2,19,0.5789473684210527,0.6842105263157895,0.7894736842105263
+evidence_size_stratum,2 chunks,Sparse-IKO,19,0.5789473684210527,0.7105263157894737,0.8421052631578947
+evidence_size_stratum,3-5 chunks,Full-IKO-V2,5,0.4,0.72,1.0
+evidence_size_stratum,3-5 chunks,Hybrid-RRF,5,0.2,0.6033333333333333,1.0
+evidence_size_stratum,3-5 chunks,Selective-IKO-V2,5,0.2,0.6033333333333333,1.0
+evidence_size_stratum,3-5 chunks,Sparse-IKO,5,0.4,0.67,1.0
+locality_stratum,cross-page,Full-IKO-V2,1,0.0,0.5,1.0
+locality_stratum,cross-page,Hybrid-RRF,1,0.0,0.25,1.0
+locality_stratum,cross-page,Selective-IKO-V2,1,0.0,0.25,1.0
+locality_stratum,cross-page,Sparse-IKO,1,0.0,0.25,1.0
+locality_stratum,same-page,Full-IKO-V2,23,0.6086956521739131,0.7217391304347827,0.8260869565217391
+locality_stratum,same-page,Hybrid-RRF,23,0.4782608695652174,0.6637681159420289,0.8260869565217391
+locality_stratum,same-page,Selective-IKO-V2,23,0.5217391304347826,0.6855072463768116,0.8260869565217391
+locality_stratum,same-page,Sparse-IKO,23,0.5652173913043478,0.7217391304347827,0.8695652173913043
