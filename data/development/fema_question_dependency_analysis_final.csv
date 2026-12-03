@@ -1,0 +1,25 @@
+﻿question_id,policy,required_evidence_units,required_gold_chunks,retrieval_dependency_class,gold_chunk_ids
+FEMA-DW-001,Dwelling,1,1,single-chunk,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c004
+FEMA-DW-002,Dwelling,2,1,single-chunk,GOVPUB-HS5_100-PURL-gpo74869.pdf::p13::c004
+FEMA-DW-003,Dwelling,1,1,single-chunk,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c006
+FEMA-DW-004,Dwelling,1,1,single-chunk,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c007
+FEMA-DW-005,Dwelling,1,1,single-chunk,GOVPUB-HS5_100-PURL-gpo74869.pdf::p16::c008
+FEMA-DW-006,Dwelling,2,1,single-chunk,GOVPUB-HS5_100-PURL-gpo74869.pdf::p23::c007
+FEMA-DW-007,Dwelling,2,2,multi-chunk,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c002 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c003
+FEMA-DW-008,Dwelling,3,2,multi-chunk,GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c004 | GOVPUB-HS5_100-PURL-gpo74869.pdf::p25::c005
+FEMA-GP-001,General Property,1,1,single-chunk,F-123_GeneralProperty_SFIP_102015.pdf::p13::c001
+FEMA-GP-002,General Property,2,2,multi-chunk,F-123_GeneralProperty_SFIP_102015.pdf::p13::c001 | F-123_GeneralProperty_SFIP_102015.pdf::p13::c002
+FEMA-GP-003,General Property,1,1,single-chunk,F-123_GeneralProperty_SFIP_102015.pdf::p13::c002
+FEMA-GP-004,General Property,2,2,multi-chunk,F-123_GeneralProperty_SFIP_102015.pdf::p10::c006 | F-123_GeneralProperty_SFIP_102015.pdf::p10::c008
+FEMA-GP-005,General Property,1,1,single-chunk,F-123_GeneralProperty_SFIP_102015.pdf::p10::c009
+FEMA-GP-006,General Property,1,1,single-chunk,F-123_GeneralProperty_SFIP_102015.pdf::p16::c003
+FEMA-GP-007,General Property,1,1,single-chunk,F-123_GeneralProperty_SFIP_102015.pdf::p16::c004
+FEMA-GP-008,General Property,1,1,single-chunk,F-123_GeneralProperty_SFIP_102015.pdf::p16::c005
+FEMA-RCBAP-001,RCBAP,3,3,multi-chunk,FEMA_RCBAP_SFIP_2021.pdf::p13::c001 | FEMA_RCBAP_SFIP_2021.pdf::p13::c002 | FEMA_RCBAP_SFIP_2021.pdf::p9::c008
+FEMA-RCBAP-002,RCBAP,2,2,multi-chunk,FEMA_RCBAP_SFIP_2021.pdf::p13::c006 | FEMA_RCBAP_SFIP_2021.pdf::p13::c008
+FEMA-RCBAP-003,RCBAP,1,1,single-chunk,FEMA_RCBAP_SFIP_2021.pdf::p15::c003
+FEMA-RCBAP-004,RCBAP,2,1,single-chunk,FEMA_RCBAP_SFIP_2021.pdf::p15::c005
+FEMA-RCBAP-005,RCBAP,1,1,single-chunk,FEMA_RCBAP_SFIP_2021.pdf::p15::c004
+FEMA-RCBAP-006,RCBAP,1,1,single-chunk,FEMA_RCBAP_SFIP_2021.pdf::p15::c007
+FEMA-RCBAP-007,RCBAP,4,4,multi-chunk,FEMA_RCBAP_SFIP_2021.pdf::p15::c008 | FEMA_RCBAP_SFIP_2021.pdf::p15::c009 | FEMA_RCBAP_SFIP_2021.pdf::p15::c010 | FEMA_RCBAP_SFIP_2021.pdf::p15::c011
+FEMA-RCBAP-008,RCBAP,2,1,single-chunk,FEMA_RCBAP_SFIP_2021.pdf::p23::c007

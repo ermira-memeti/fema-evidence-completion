@@ -1,0 +1,290 @@
+{
+  "concepts": {
+    "coverage": {
+      "query_patterns": [
+        "\\bcover(?:age|ed|s|ing)?\\b",
+        "\\binsur(?:e|ed|ance)\\b",
+        "\\bbenefit(?:s)?\\b",
+        "\\beligib(?:le|ility)\\b"
+      ],
+      "chunk_patterns": [
+        "\\bcoverage\\s+[a-d]\\b",
+        "\\bcover(?:age|ed|s|ing)?\\b",
+        "\\bwe\\s+insure\\b",
+        "\\binsured\\s+(?:building|property|loss)\\b",
+        "\\beligib(?:le|ility)\\b"
+      ],
+      "expansion_terms": [
+        "coverage",
+        "covered",
+        "insured",
+        "eligible",
+        "benefit"
+      ]
+    },
+    "exclusion": {
+      "query_patterns": [
+        "\\bexclusion(?:s)?\\b",
+        "\\bexcluded\\b",
+        "\\bnot\\s+covered\\b",
+        "\\bdo(?:es)?\\s+not\\s+cover\\b"
+      ],
+      "chunk_patterns": [
+        "\\bexclusion(?:s)?\\b",
+        "\\bexcluded\\b",
+        "\\bnot\\s+covered\\b",
+        "\\bwe\\s+do\\s+not\\s+(?:cover|insure|pay)\\b",
+        "\\bdoes\\s+not\\s+cover\\b",
+        "\\bproperty\\s+not\\s+covered\\b"
+      ],
+      "expansion_terms": [
+        "exclusion",
+        "excluded",
+        "not covered",
+        "we do not cover",
+        "not insured"
+      ]
+    },
+    "exception": {
+      "query_patterns": [
+        "\\bexception(?:s)?\\b",
+        "\\bexcept\\b",
+        "\\bunless\\b",
+        "\\bexempt(?:ion|ed)?\\b",
+        "\\bdoes\\s+not\\s+apply\\b"
+      ],
+      "chunk_patterns": [
+        "\\bexception(?:s)?\\b",
+        "\\bexcept\\b",
+        "\\bunless\\b",
+        "\\bhowever\\b",
+        "\\bdoes\\s+not\\s+apply\\b",
+        "\\bno\\s+deductible\\s+applies\\b",
+        "\\bdeductible\\s+does\\s+not\\s+apply\\b",
+        "\\bdo\\s+not\\s+charge\\s+a\\s+separate\\s+deductible\\b"
+      ],
+      "expansion_terms": [
+        "exception",
+        "except",
+        "unless",
+        "however",
+        "does not apply",
+        "exempt"
+      ]
+    },
+    "deductible": {
+      "query_patterns": [
+        "\\bdeductible(?:s)?\\b"
+      ],
+      "chunk_patterns": [
+        "\\bdeductible(?:s)?\\b"
+      ],
+      "expansion_terms": [
+        "deductible",
+        "deductibles",
+        "amount exceeding deductible"
+      ]
+    },
+    "limit": {
+      "query_patterns": [
+        "\\blimit(?:s|ation|ations)?\\b",
+        "\\bmaximum\\b",
+        "\\bup\\s+to\\b",
+        "\\bcannot\\s+exceed\\b",
+        "\\bhow\\s+much\\b"
+      ],
+      "chunk_patterns": [
+        "\\blimit(?:s|ation|ations)?\\b",
+        "\\bmaximum\\b",
+        "\\bup\\s+to\\b",
+        "\\bcannot\\s+exceed\\b",
+        "\\bwhichever\\s+is\\s+less\\b",
+        "\\bleast\\s+of\\s+the\\s+following\\b"
+      ],
+      "expansion_terms": [
+        "limit",
+        "limits",
+        "maximum",
+        "up to",
+        "cannot exceed",
+        "whichever is less"
+      ]
+    },
+    "condition": {
+      "query_patterns": [
+        "\\bcondition(?:s)?\\b",
+        "\\brequire(?:d|ment|ments)?\\b",
+        "\\bqualif(?:y|ies|ied|ication)\\b",
+        "\\bwhen\\s+may\\b",
+        "\\bwhat\\s+happens\\s+when\\b"
+      ],
+      "chunk_patterns": [
+        "\\bcondition(?:s)?\\b",
+        "\\bprovided\\b",
+        "\\bsubject\\s+to\\b",
+        "\\bmust\\b",
+        "\\brequire(?:d|ment|ments)?\\b",
+        "\\bif\\b",
+        "\\bwhen\\b"
+      ],
+      "expansion_terms": [
+        "condition",
+        "conditions",
+        "required",
+        "provided",
+        "subject to",
+        "must"
+      ]
+    },
+    "loss_settlement": {
+      "query_patterns": [
+        "\\bloss\\s+(?:payment|settlement)\\b",
+        "\\breplacement\\s+cost\\b",
+        "\\bactual\\s+cash\\s+value\\b",
+        "\\bpayment\\s+calculated\\b",
+        "\\bhow\\s+is\\s+.*payment\\b"
+      ],
+      "chunk_patterns": [
+        "\\bloss\\s+(?:payment|settlement)\\b",
+        "\\breplacement\\s+cost\\b",
+        "\\bactual\\s+cash\\s+value\\b",
+        "\\bwe\\s+will\\s+pay\\b",
+        "\\bpayment\\b"
+      ],
+      "expansion_terms": [
+        "loss payment",
+        "loss settlement",
+        "replacement cost",
+        "actual cash value",
+        "payment"
+      ]
+    },
+    "coinsurance": {
+      "query_patterns": [
+        "\\bcoinsurance\\b"
+      ],
+      "chunk_patterns": [
+        "\\bcoinsurance\\b"
+      ],
+      "expansion_terms": [
+        "coinsurance",
+        "insurance threshold",
+        "coinsurance penalty",
+        "required amount of insurance"
+      ]
+    },
+    "obligation": {
+      "query_patterns": [
+        "\\bobligation(?:s)?\\b",
+        "\\bdut(?:y|ies)\\b",
+        "\\bproof\\s+of\\s+loss\\b",
+        "\\bnotice\\s+of\\s+loss\\b",
+        "\\bwithin\\s+\\d+\\s+days\\b",
+        "\\bmust\\s+(?:submit|provide|sign|notify|file)\\b"
+      ],
+      "chunk_patterns": [
+        "\\bproof\\s+of\\s+loss\\b",
+        "\\bnotice\\s+of\\s+loss\\b",
+        "\\bdut(?:y|ies)\\b",
+        "\\bwithin\\s+\\d+\\s+days\\b",
+        "\\bmust\\s+(?:submit|provide|sign|notify|file|comply)\\b",
+        "\\brelease\\s+agreeing\\b"
+      ],
+      "expansion_terms": [
+        "obligation",
+        "requirement",
+        "proof of loss",
+        "notice of loss",
+        "must comply"
+      ]
+    },
+    "endorsement": {
+      "query_patterns": [
+        "\\bendorsement(?:s)?\\b",
+        "\\brider(?:s)?\\b"
+      ],
+      "chunk_patterns": [
+        "\\bendorsement(?:s)?\\b",
+        "\\brider(?:s)?\\b"
+      ],
+      "expansion_terms": [
+        "endorsement",
+        "endorsements",
+        "rider",
+        "policy modification"
+      ]
+    }
+  },
+  "relations": {
+    "coverage": [
+      "exclusion",
+      "exception",
+      "limit",
+      "deductible",
+      "condition"
+    ],
+    "exclusion": [
+      "exception",
+      "coverage"
+    ],
+    "exception": [
+      "exclusion",
+      "coverage"
+    ],
+    "deductible": [
+      "exception",
+      "condition",
+      "limit",
+      "coverage"
+    ],
+    "limit": [
+      "coverage",
+      "deductible",
+      "condition",
+      "loss_settlement"
+    ],
+    "condition": [
+      "coverage",
+      "exclusion",
+      "exception",
+      "deductible",
+      "limit"
+    ],
+    "loss_settlement": [
+      "limit",
+      "deductible",
+      "condition",
+      "coinsurance"
+    ],
+    "coinsurance": [
+      "limit",
+      "deductible",
+      "condition",
+      "loss_settlement"
+    ],
+    "obligation": [
+      "condition",
+      "coverage",
+      "loss_settlement"
+    ],
+    "endorsement": [
+      "coverage",
+      "exclusion",
+      "exception",
+      "limit"
+    ]
+  },
+  "weights": {
+    "base_rrf": 0.7,
+    "direct_concept": 0.2,
+    "related_concept": 0.1,
+    "completion_bonus": 0.18,
+    "rrf_constant": 60,
+    "candidate_k": 50
+  },
+  "notes": {
+    "evaluation_setting": "policy-scoped",
+    "gold_used_during_retrieval": false,
+    "status": "frozen pilot configuration"
+  }
+}
