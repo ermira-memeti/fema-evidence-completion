@@ -1,0 +1,7 @@
+method,question_id,rank,original_chunk,new_chunk
+Hybrid-RRF,HO-GP-Q-MC-03,8,F-123_GeneralProperty_SFIP_102015.pdf::p17::c007,F-123_GeneralProperty_SFIP_102015.pdf::p8::c005
+Hybrid-RRF,HO-GP-Q-MC-03,9,F-123_GeneralProperty_SFIP_102015.pdf::p8::c005,F-123_GeneralProperty_SFIP_102015.pdf::p17::c007
+Full-IKO,HO-GP-Q-MC-03,9,F-123_GeneralProperty_SFIP_102015.pdf::p17::c007,F-123_GeneralProperty_SFIP_102015.pdf::p8::c005
+Full-IKO,HO-GP-Q-MC-03,10,F-123_GeneralProperty_SFIP_102015.pdf::p8::c005,F-123_GeneralProperty_SFIP_102015.pdf::p17::c007
+Full-IKO,HO-GP-Q-MC-04,4,F-123_GeneralProperty_SFIP_102015.pdf::p8::c007,F-123_GeneralProperty_SFIP_102015.pdf::p8::c005
+Full-IKO,HO-GP-Q-MC-04,5,F-123_GeneralProperty_SFIP_102015.pdf::p8::c005,F-123_GeneralProperty_SFIP_102015.pdf::p8::c007

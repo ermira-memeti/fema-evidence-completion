@@ -1,0 +1,14 @@
+{
+  "method": "Selective-IKO-V2",
+  "phase": "development",
+  "verified_at_utc": "2026-10-14T20:18:07.013566+00:00",
+  "questions": 24,
+  "ranking_positions": 240,
+  "matching_positions": 240,
+  "mismatching_positions": 0,
+  "gate_activations": 2,
+  "original_reference_file": "[LOCAL_WORKSPACE]\\01_FEMA\\iko_selective_gated_scoped_v2_results.csv",
+  "original_reference_sha256": "b6faa11c1e0d0366ee03a6250061447d4aa563a8caf0c756a3d5a82ab5c4931c",
+  "evaluation_k": 5,
+  "held_out_evaluation_executed": false
+}

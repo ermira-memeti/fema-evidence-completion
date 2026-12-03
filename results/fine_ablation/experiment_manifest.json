@@ -1,0 +1,91 @@
+{
+  "analysis_type": "post-hoc exploratory",
+  "configuration_status": "reconstructed from development notebook and ablation manifest; original frozen JSON absent",
+  "original_frozen_identifier_verified": false,
+  "configurations": {
+    "hybrid_rrf": {
+      "concept": false,
+      "adjacency": false,
+      "references": false
+    },
+    "concept_only": {
+      "concept": true,
+      "adjacency": false,
+      "references": false
+    },
+    "adjacency_only": {
+      "concept": false,
+      "adjacency": true,
+      "references": false
+    },
+    "reference_only": {
+      "concept": false,
+      "adjacency": false,
+      "references": true
+    },
+    "structure_only": {
+      "concept": false,
+      "adjacency": true,
+      "references": true
+    },
+    "concept_adjacency": {
+      "concept": true,
+      "adjacency": true,
+      "references": false
+    },
+    "concept_reference": {
+      "concept": true,
+      "adjacency": false,
+      "references": true
+    },
+    "full_iko": {
+      "concept": true,
+      "adjacency": true,
+      "references": true
+    }
+  },
+  "method_configuration": {
+    "ontology_expansion_terms": {
+      "coverage": "coverage applies",
+      "exclusion": "not covered",
+      "exception": "exception",
+      "deductible": "deductible exemption",
+      "limit": "limit of liability",
+      "condition": "eligibility condition",
+      "loss_settlement": "loss settlement",
+      "coinsurance": "coinsurance penalty",
+      "loss_obligation": "proof of loss"
+    },
+    "maximum_question_companion_concepts": 2,
+    "ontology_branch_weight": 0.2
+  },
+  "heldout_mapping": "data/heldout/heldout_evidence_mapping_stage6.csv",
+  "seed": 42,
+  "bootstrap_resamples": 20000,
+  "saved_ranking_verification": [
+    {
+      "split": "development",
+      "method": "hybrid_rrf",
+      "reference": "hybrid_rrf_results.csv",
+      "matched_questions": 24,
+      "total_questions": 24,
+      "all_matched": true
+    },
+    {
+      "split": "heldout",
+      "method": "hybrid_rrf",
+      "reference": "hybrid_rrf_top10.csv",
+      "matched_questions": 23,
+      "total_questions": 24,
+      "all_matched": false
+    },
+    {
+      "split": "heldout",
+      "method": "full_iko",
+      "reference": "full_iko_v2_top10.csv",
+      "matched_questions": 22,
+      "total_questions": 24,
+      "all_matched": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+metric,factor,mean_paired_effect,bootstrap_CI95_lower,bootstrap_CI95_upper,questions,notes
+ecs,concept_bundle,-0.004166666666666668,-0.06145833333333334,0.07395833333333333,24,exploratory factorial marginal contrast; concept bundles dependency scoring plus sparse query expansion
+ecs,adjacency,0.0857638888888889,0.008333333333333337,0.16493055555555555,24,exploratory factorial marginal contrast
+ecs,reference_links,-0.026041666666666668,-0.052083333333333336,-0.005208333333333333,24,exploratory factorial marginal contrast
+complete_evidence,concept_bundle,0.020833333333333332,-0.041666666666666664,0.11458333333333333,24,exploratory factorial marginal contrast; concept bundles dependency scoring plus sparse query expansion
+complete_evidence,adjacency,0.125,-0.020833333333333332,0.28125,24,exploratory factorial marginal contrast
+complete_evidence,reference_links,-0.041666666666666664,-0.09375,0.0,24,exploratory factorial marginal contrast
