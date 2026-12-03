@@ -1,6 +1,1 @@
-LICENSE DECISION PENDING
 
-This review package does not assign an open-source license or grant new rights.
-Before public publication, the authors should choose the intended code/data license
-and confirm the terms applicable to included source policy PDFs and other third-party material.
-The source archive did not include an explicit project license.
